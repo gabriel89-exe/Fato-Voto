@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-11-27T19:00:57.334Z",
+  "coletadoEm": "2026-11-29T17:52:28.429Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -3014,7 +3014,7 @@
           {
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
             "sigla": "REQ",
-            "total": 195
+            "total": 197
           },
           {
             "tipo": "Indicação",
@@ -3047,14 +3047,14 @@
             "total": 112
           },
           {
-            "tipo": "Emenda na Comissão",
-            "sigla": "EMC",
+            "tipo": "Requerimento de Moção",
+            "sigla": "REQ",
             "total": 76
           },
           {
-            "tipo": "Requerimento de Moção",
-            "sigla": "REQ",
-            "total": 75
+            "tipo": "Emenda na Comissão",
+            "sigla": "EMC",
+            "total": 76
           },
           {
             "tipo": "Projeto de Decreto Legislativo de Sustação de Atos Normativos do Poder Executivo",
@@ -3269,6 +3269,26 @@
         ],
         "recentes": [
           {
+            "id": 2660497,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 135,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços informações acerca dos impactos econômicos e comerciais decorrentes das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, bem como das providências adotadas para a defesa da competitividade nacional.",
+            "apresentadaEm": "2026-11-27T18:15",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660497"
+          },
+          {
+            "id": 2660496,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 134,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado das Relações Exteriores informações acerca da atuação diplomática brasileira diante da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis interesses protecionistas envolvidos e das providências adotadas para a defesa dos interesses comerciais brasileiros.",
+            "apresentadaEm": "2026-11-27T17:50",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660496"
+          },
+          {
             "id": 2660358,
             "sigla": "REQ",
             "tipo": "Requerimento de Moção",
@@ -3277,6 +3297,16 @@
             "ementa": "Requer a aprovação de Moção de Repúdio às declarações do Presidente da República Francesa, Emmanuel Macron, que qualificou a carne brasileira como “dopada”, desqualificando a produção agropecuária nacional e comprometendo a imagem do Brasil no mercado internacional.",
             "apresentadaEm": "2026-11-26T16:23",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660358"
+          },
+          {
+            "id": 2660495,
+            "sigla": "REQ",
+            "tipo": "Requerimento de Moção",
+            "numero": 133,
+            "ano": 2026,
+            "ementa": "Requer a aprovação de Moção de Repúdio às declarações do Presidente da República Francesa, Emmanuel Macron, que qualificou a carne brasileira como “dopada”, desqualificando a produção agropecuária nacional e comprometendo a imagem do Brasil no mercado internacional.",
+            "apresentadaEm": "2026-11-26T15:32",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660495"
           },
           {
             "id": 2660365,
@@ -3337,36 +3367,6 @@
             "ementa": "REFERÊNCIA: CORPO DA LEI, CAP IV, SEÇÃO X, SUBSEÇÃO II, ART 77 – INCLUIR O PARÁGRAFO: “§ __. A EXECUÇÃO FINANCEIRA DAS PROGRAMAÇÕES ORÇAMENTÁRIAS INCLUÍDAS OU ACRESCIDAS POR EMENDAS PARLAMENTARES DESTINADAS A AÇÕES E SERVIÇOS PÚBLICOS DE SAÚDE DEVERÁ ASSEGURAR A LIBERAÇÃO DE, NO MÍNIMO, 65% (SESSENTA E CINCO POR CENTO) DOS RECURSOS PREVISTOS PARA O EXERCÍCIO ATÉ 30 DE JUNHO DE 2027, ESPECIALMENTE AQUELES DESTINADOS AOS FUNDOS MUNICIPAIS DE SAÚDE, OBSERVADOS OS REQUISITOS LEGAIS E TÉCNICOS NECESSÁRIOS À TRANSFERÊNCIA, CABENDO AOS ÓRGÃOS RESPONSÁVEIS ADEQUAR SEUS CRONOGRAMAS DE DESEMBOLSO PARA O CUMPRIMENTO DO DISPOSTO NESTE PARÁGRAFO.”",
             "apresentadaEm": "2026-11-17T19:14",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654865"
-          },
-          {
-            "id": 2654858,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 11,
-            "ano": 2026,
-            "ementa": "REFERÊNCIA: CORPO DA LEI, CAP IV, SEÇÃO X, SUBSEÇÃO I, ART 70 – INCLUIR O ARTIGO: “ART. __. NO EXERCÍCIO FINANCEIRO DE 2027, O PODER EXECUTIVO FEDERAL PODERÁ PROMOVER A AMPLIAÇÃO DOS LIMITES FINANCEIROS DESTINADOS AO CUSTEIO DA ATENÇÃO PRIMÁRIA À SAÚDE – APS E DA MÉDIA E ALTA COMPLEXIDADE AMBULATORIAL E HOSPITALAR – MAC, EM FAVOR DOS ESTADOS, DO DISTRITO FEDERAL E DOS MUNICÍPIOS, OBSERVADA A DISPONIBILIDADE ORÇAMENTÁRIA E FINANCEIRA. § 1º A AMPLIAÇÃO DE QUE TRATA O CAPUT PODERÁ CONSIDERAR A DEMANDA REPRIMIDA POR CONSULTAS, EXAMES, PROCEDIMENTOS, CIRURGIAS ELETIVAS, INTERNAÇÕES E DEMAIS SERVIÇOS ASSISTENCIAIS, BEM COMO O CRESCIMENTO POPULACIONAL, A CAPACIDADE INSTALADA E A NECESSIDADE DE MANUTENÇÃO E EXPANSÃO DOS SERVIÇOS DE SAÚDE. § 2º OS RECURSOS PODERÃO CONTEMPLAR SERVIÇOS EXECUTADOS POR ESTABELECIMENTOS PÚBLICOS E ENTIDADES PRIVADAS SEM FINS LUCRATIVOS INTEGRANTES DA REDE COMPLEMENTAR DO SISTEMA ÚNICO DE SAÚDE – SUS, MEDIANTE OS RESPECTIVOS FUNDOS DE SAÚDE E INSTRUMENTOS LEGAIS APLICÁVEIS. § 3º O MINISTÉRIO DA SAÚDE ADOTARÁ PROCEDIMENTOS SIMPLIFICADOS PARA ANÁLISE, HABILITAÇÃO E APROVAÇÃO DOS PEDIDOS DE AMPLIAÇÃO DOS LIMITES FINANCEIROS, PRIORIZANDO A UTILIZAÇÃO DE INFORMAÇÕES JÁ DISPONÍVEIS NOS SISTEMAS OFICIAIS DO SUS E DISPENSANDO A REAPRESENTAÇÃO DE DOCUMENTOS E INFORMAÇÕES ANTERIORMENTE FORNECIDOS À ADMINISTRAÇÃO PÚBLICA FEDERAL. § 4º A ANÁLISE DOS PEDIDOS DEVERÁ OBSERVAR CRITÉRIOS OBJETIVOS, TRANSPARENTES E PROPORCIONAIS À NATUREZA DA SOLICITAÇÃO, EVITANDO EXIGÊNCIAS ADMINISTRATIVAS DESNECESSÁRIAS QUE RETARDEM A DISPONIBILIZAÇÃO DOS RECURSOS. § 5º A SIMPLIFICAÇÃO DOS PROCEDIMENTOS NÃO AFASTARÁ AS EXIGÊNCIAS LEGAIS DE CONTROLE, FISCALIZAÇÃO, TRANSPARÊNCIA, PRESTAÇÃO DE CONTAS E COMPROVAÇÃO DA EFETIVA PRESTAÇÃO DOS SERVIÇOS DE SAÚDE.”",
-            "apresentadaEm": "2026-11-17T19:13",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654858"
-          },
-          {
-            "id": 2654853,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 10,
-            "ano": 2026,
-            "ementa": "REFERÊNCIA: CORPO DA LEI, CAP V, SEÇÃO III, ART 104, § 7, INCISO II - MODIFICAR O INCISO II: “II - FICA VEDADA QUALQUER DEDUÇÃO DO VALOR DESTINADO AO BENEFICIÁRIO NAS TRANSFERÊNCIAS ESPECIAIS DE QUE TRATA O ART. 166-A, INCISO I, DA CONSTITUIÇÃO FEDERAL, PARA CUSTEIO DE DESPESAS ADMINISTRATIVAS, OPERACIONAIS, DE ACOMPANHAMENTO OU DE FISCALIZAÇÃO, DEVENDO TAIS DESPESAS SER SUPORTADAS POR DOTAÇÕES ORÇAMENTÁRIAS PRÓPRIAS DOS ÓRGÃOS OU ENTIDADES RESPONSÁVEIS, SEM PREJUÍZO DAS ATIVIDADES DE CONTROLE LEGALMENTE EXIGIDAS.”",
-            "apresentadaEm": "2026-11-17T19:11",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654853"
-          },
-          {
-            "id": 2654851,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 9,
-            "ano": 2026,
-            "ementa": "REFERÊNCIA: CORPO DA LEI, CAP IV, SEÇÃO X, SUBSEÇÃO II, ART 77 - INCLUIR O PARÁGRAFO: “PARÁGRAFO ÚNICO. OS RECURSOS FINANCEIROS DESTINADOS ÀS PROGRAMAÇÕES ORÇAMENTÁRIAS INCLUÍDAS OU ACRESCIDAS POR EMENDAS PARLAMENTARES DEVERÃO SER LIBERADOS NO PRAZO MÁXIMO DE TRINTA DIAS, CONTADO DA DATA EM QUE AS RESPECTIVAS DESPESAS ESTIVEREM DEVIDAMENTE LIQUIDADAS E APTAS PARA PAGAMENTO, APÓS O CUMPRIMENTO DE TODAS AS EXIGÊNCIAS LEGAIS, TÉCNICAS E ADMINISTRATIVAS APLICÁVEIS, RESSALVADAS AS RESTRIÇÕES LEGAIS À EXECUÇÃO FINANCEIRA E AS DETERMINAÇÕES JUDICIAIS, DEVIDAMENTE FUNDAMENTADAS.”",
-            "apresentadaEm": "2026-11-17T19:10",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654851"
           }
         ]
       }
