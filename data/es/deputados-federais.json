@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-11-29T17:52:28.429Z",
+  "coletadoEm": "2026-11-30T22:37:25.903Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -2442,7 +2442,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 405395.32,
-        "documentos": 1703,
+        "documentos": 1704,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2980,8 +2980,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1226,
-          "total": 1703
+          "com": 1227,
+          "total": 1704
         }
       },
       "proposicoes": {
@@ -3014,7 +3014,7 @@
           {
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
             "sigla": "REQ",
-            "total": 197
+            "total": 200
           },
           {
             "tipo": "Indicação",
@@ -3074,7 +3074,7 @@
           {
             "tipo": "Requerimento (Outros)",
             "sigla": "REQ",
-            "total": 52
+            "total": 53
           },
           {
             "tipo": "Sugestão de Emenda à LDO - Comissões",
@@ -3269,6 +3269,16 @@
         ],
         "recentes": [
           {
+            "id": 2660513,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 133,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços informações acerca dos impactos econômicos e comerciais decorrentes das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, bem como das providências adotadas para a defesa da competitividade nacional.",
+            "apresentadaEm": "2026-11-27T18:15",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660513"
+          },
+          {
             "id": 2660497,
             "sigla": "REQ",
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
@@ -3277,6 +3287,26 @@
             "ementa": "Requer ao Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços informações acerca dos impactos econômicos e comerciais decorrentes das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, bem como das providências adotadas para a defesa da competitividade nacional.",
             "apresentadaEm": "2026-11-27T18:15",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660497"
+          },
+          {
+            "id": 2660517,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 134,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado das Relações Exteriores informações acerca da atuação diplomática brasileira diante da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis interesses protecionistas envolvidos e das providências adotadas para a defesa dos interesses comerciais brasileiros.",
+            "apresentadaEm": "2026-11-27T17:50",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660517"
+          },
+          {
+            "id": 2660507,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 132,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado do Meio Ambiente e Mudança do Clima informações acerca dos fundamentos técnicos, científicos e jurídicos da proposta de Instrução Normativa submetida à consulta pública pela Portaria IBAMA nº 214, de 12 de novembro de 2026, bem como dos seus potenciais impactos sobre a criação legalizada de animais silvestres, os empreendimentos regularmente licenciados, a segurança jurídica dos criadores e o combate ao tráfico de animais silvestres no Brasil.",
+            "apresentadaEm": "2026-11-27T17:50",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660507"
           },
           {
             "id": 2660496,
@@ -3337,36 +3367,6 @@
             "ementa": "Requer informações ao Tribunal de Contas da União (TCU) acerca das denúncias de fraudes na concessão de financiamentos rurais mediante utilização de imóveis fictícios e registros fundiários fraudulentos, dos indícios de possível atuação de organizações criminosas e participação de agentes públicos e privados, bem como das falhas nos mecanismos de fiscalização, prevenção e combate à corrupção no âmbito das instituições financeiras públicas federais.",
             "apresentadaEm": "2026-11-23T13:38",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658835"
-          },
-          {
-            "id": 2656765,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 398,
-            "ano": 2026,
-            "ementa": "Requer informações ao Ministro de Estado da Fazenda acerca das denúncias de fraudes na concessão de financiamentos rurais mediante utilização de imóveis fictícios e registros fundiários fraudulentos, dos indícios de possível atuação de organizações criminosas e participação de agentes públicos e privados, bem como das falhas nos mecanismos de fiscalização, prevenção e combate à corrupção no âmbito das instituições financeiras públicas federais",
-            "apresentadaEm": "2026-11-23T11:14",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2656765"
-          },
-          {
-            "id": 2655474,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Convocação de Ministro de Estado na Comissão (art. 50, CF)",
-            "numero": 118,
-            "ano": 2026,
-            "ementa": "Requer a convocação do Ministro de Estado da Fazenda, Dario Carnevalli Durigan, para prestar esclarecimentos acerca das denúncias de fraudes na concessão de financiamentos rurais mediante utilização de imóveis fictícios e registros fundiários fraudulentos, dos indícios de possível atuação de organizações criminosas e participação de agentes públicos e privados, bem como das falhas nos mecanismos de fiscalização, prevenção e combate à corrupção no âmbito das instituições financeiras públicas federais.",
-            "apresentadaEm": "2026-11-18T16:51",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655474"
-          },
-          {
-            "id": 2654865,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 12,
-            "ano": 2026,
-            "ementa": "REFERÊNCIA: CORPO DA LEI, CAP IV, SEÇÃO X, SUBSEÇÃO II, ART 77 – INCLUIR O PARÁGRAFO: “§ __. A EXECUÇÃO FINANCEIRA DAS PROGRAMAÇÕES ORÇAMENTÁRIAS INCLUÍDAS OU ACRESCIDAS POR EMENDAS PARLAMENTARES DESTINADAS A AÇÕES E SERVIÇOS PÚBLICOS DE SAÚDE DEVERÁ ASSEGURAR A LIBERAÇÃO DE, NO MÍNIMO, 65% (SESSENTA E CINCO POR CENTO) DOS RECURSOS PREVISTOS PARA O EXERCÍCIO ATÉ 30 DE JUNHO DE 2027, ESPECIALMENTE AQUELES DESTINADOS AOS FUNDOS MUNICIPAIS DE SAÚDE, OBSERVADOS OS REQUISITOS LEGAIS E TÉCNICOS NECESSÁRIOS À TRANSFERÊNCIA, CABENDO AOS ÓRGÃOS RESPONSÁVEIS ADEQUAR SEUS CRONOGRAMAS DE DESEMBOLSO PARA O CUMPRIMENTO DO DISPOSTO NESTE PARÁGRAFO.”",
-            "apresentadaEm": "2026-11-17T19:14",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654865"
           }
         ]
       }
@@ -3928,7 +3928,7 @@
           {
             "tipo": "Requerimento de Urgência (Art. 155 do RICD)",
             "sigla": "REQ",
-            "total": 26
+            "total": 27
           },
           {
             "tipo": "Emenda na Comissão",
@@ -3938,7 +3938,7 @@
           {
             "tipo": "Indicação",
             "sigla": "INC",
-            "total": 17
+            "total": 18
           },
           {
             "tipo": "Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento",
@@ -3948,7 +3948,7 @@
           {
             "tipo": "Requerimento de Informação",
             "sigla": "RIC",
-            "total": 10
+            "total": 11
           },
           {
             "tipo": "Requerimento de Instituição de CPI",
@@ -4073,6 +4073,36 @@
         ],
         "recentes": [
           {
+            "id": 2660785,
+            "sigla": "INC",
+            "tipo": "Indicação",
+            "numero": 1746,
+            "ano": 2026,
+            "ementa": "Sugere ao Ministério das Relações Exteriores a adoção de providências diplomáticas e consulares urgentes em favor da cidadã brasileira Letícia Villar Pais, atleta da Seleção Brasileira de Futebol de Areia, atualmente privada de liberdade na Federação Russa, com vistas à proteção de seus direitos e à viabilização de seu retorno ao Brasil.",
+            "apresentadaEm": "2026-11-30T17:58",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660785"
+          },
+          {
+            "id": 2660784,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3094,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Senhor Ministro de Estado das Relações Exteriores acerca das providências diplomáticas e consulares adotadas pelo Governo brasileiro em relação à cidadã brasileira Letícia Villar Pais, atleta da Seleção Brasileira de Futebol de Areia, atualmente privada de liberdade na Federação Russa.",
+            "apresentadaEm": "2026-11-30T17:58",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660784"
+          },
+          {
+            "id": 2660564,
+            "sigla": "REQ",
+            "tipo": "Requerimento de Urgência (Art. 155 do RICD)",
+            "numero": 4570,
+            "ano": 2026,
+            "ementa": "Requer a urgência para a apreciação do PL nº 5967/2026.",
+            "apresentadaEm": "2026-11-30T11:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660564"
+          },
+          {
             "id": 2659905,
             "sigla": "PL",
             "tipo": "Projeto de Lei",
@@ -4141,36 +4171,6 @@
             "ementa": "Altera a legislação eleitoral para instituir o voto distrital misto para a eleição de representantes da Câmara dos Deputados, Assembleias Legislativas, Câmara Legislativa e das Câmaras Municipais dos Municípios com mais de duzentos mil eleitores.",
             "apresentadaEm": "2026-11-03T14:29",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649800"
-          },
-          {
-            "id": 2649030,
-            "sigla": "REC",
-            "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
-            "numero": 19,
-            "ano": 2026,
-            "ementa": "Recurso contra a apreciação conclusiva do Projeto de Lei nº 3757/2020, que dispõe sobre a atividade de operação logística, sobre a emissão de títulos por empresas de armazéns gerais e dá outras providências.",
-            "apresentadaEm": "2026-10-27T16:04",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649030"
-          },
-          {
-            "id": 2644734,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Registro de Frente Parlamentar na Câmara dos Deputados",
-            "numero": 4125,
-            "ano": 2026,
-            "ementa": "Requer a criação da Frente Parlamentar Mista pela Integração Continental e Desenvolvimento Sul-Americano",
-            "apresentadaEm": "2026-08-27T15:19",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644734"
-          },
-          {
-            "id": 2640403,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Registro de Frente Parlamentar na Câmara dos Deputados",
-            "numero": 3956,
-            "ano": 2026,
-            "ementa": "Requer a criação da Frente Parlamentar Mista em Defesa do Programa Espacial Brasileiro.",
-            "apresentadaEm": "2026-07-17T14:58",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640403"
           }
         ]
       }
@@ -7566,7 +7566,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1136,
+        "documentos": 1139,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -8086,8 +8086,8 @@
           }
         ],
         "comprovantes": {
-          "com": 690,
-          "total": 1136
+          "com": 693,
+          "total": 1139
         }
       },
       "proposicoes": {
