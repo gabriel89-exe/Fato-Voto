@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-11-30T22:37:25.903Z",
+  "coletadoEm": "2026-12-02T06:56:30.754Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -36,7 +36,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
         "total": 263588.1799999997,
-        "documentos": 1138,
+        "documentos": 1139,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -574,8 +574,8 @@
           }
         ],
         "comprovantes": {
-          "com": 739,
-          "total": 1138
+          "com": 740,
+          "total": 1139
         }
       },
       "proposicoes": {
@@ -865,19 +865,19 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/204355.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
-        "total": 541079.7399999999,
+        "total": 540549.3199999998,
         "documentos": 1551,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 540764.7399999999,
-            "notas": 503,
+            "valor": 540234.3199999998,
+            "notas": 502,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
                 "cnpjCpf": "02012862000160",
-                "total": 431206.66000000015,
-                "notas": 391,
+                "total": 430676.24000000017,
+                "notas": 390,
                 "outrosNomes": [
                   "TAM"
                 ]
@@ -1175,15 +1175,15 @@
           },
           {
             "competencia": "2026-09",
-            "valor": 14257.420000000002
+            "valor": 13727
           }
         ],
         "fornecedores": [
           {
             "nome": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
-            "total": 431471.66000000015,
-            "notas": 393,
+            "total": 430941.24000000017,
+            "notas": 392,
             "outrosNomes": [
               "TAM",
               "Cia Aérea - TAM"
@@ -1641,7 +1641,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220528",
       "despesas": {
         "total": 444744.1800000001,
-        "documentos": 1104,
+        "documentos": 1105,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2001,8 +2001,8 @@
           }
         ],
         "glosas": {
-          "quantidade": 83,
-          "valor": 16740.690000000006,
+          "quantidade": 84,
+          "valor": 16824.610000000008,
           "exemplos": [
             {
               "id": "7859304",
@@ -2179,8 +2179,8 @@
           }
         ],
         "comprovantes": {
-          "com": 447,
-          "total": 1104
+          "com": 448,
+          "total": 1105
         }
       },
       "proposicoes": {
@@ -2442,7 +2442,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 405395.32,
-        "documentos": 1704,
+        "documentos": 1709,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2802,8 +2802,8 @@
           }
         ],
         "glosas": {
-          "quantidade": 71,
-          "valor": 7730.59,
+          "quantidade": 72,
+          "valor": 7859.58,
           "exemplos": [
             {
               "id": "7623826",
@@ -2980,8 +2980,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1227,
-          "total": 1704
+          "com": 1231,
+          "total": 1709
         }
       },
       "proposicoes": {
@@ -2989,7 +2989,7 @@
           {
             "tipo": "Requerimento de Informação",
             "sigla": "RIC",
-            "total": 338
+            "total": 340
           },
           {
             "tipo": "Requerimento de Registro de Frente Parlamentar na Câmara dos Deputados",
@@ -3014,12 +3014,12 @@
           {
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
             "sigla": "REQ",
-            "total": 200
+            "total": 202
           },
           {
             "tipo": "Indicação",
             "sigla": "INC",
-            "total": 186
+            "total": 187
           },
           {
             "tipo": "Requerimento de Convocação de Ministro de Estado no Plenário (art. 50, CF)",
@@ -3029,7 +3029,7 @@
           {
             "tipo": "Solicitação de Informação ao TCU",
             "sigla": "SIT",
-            "total": 134
+            "total": 136
           },
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
@@ -3269,6 +3269,76 @@
         ],
         "recentes": [
           {
+            "id": 2660832,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3100,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado da Agricultura e Pecuária informações acerca da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis fundamentos protecionistas dessas medidas, dos prejuízos econômicos à cadeia produtiva nacional e das providências adotadas pelo Governo Federal para o restabelecimento das relações comerciais.",
+            "apresentadaEm": "2026-12-01T11:27",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660832"
+          },
+          {
+            "id": 2660873,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 137,
+            "ano": 2026,
+            "ementa": "Requer ao Ministro de Estado da Agricultura e Pecuária informações acerca da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis fundamentos protecionistas dessas medidas, dos prejuízos econômicos à cadeia produtiva nacional e das providências adotadas pelo Governo Federal para o restabelecimento das relações comerciais.",
+            "apresentadaEm": "2026-12-01T11:00",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660873"
+          },
+          {
+            "id": 2660814,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 61,
+            "ano": 2026,
+            "ementa": "Solicita ao Tribunal de Contas da União informações acerca da fiscalização da aplicação dos recursos provenientes de operação de crédito externo, com garantia da União, destinados à construção do Complexo de Saúde Norte, no Município de São Mateus, Estado do Espírito Santo, bem como dos riscos financeiros decorrentes dos atrasos e das possíveis irregularidades na execução do empreendimento.",
+            "apresentadaEm": "2026-12-01T09:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660814"
+          },
+          {
+            "id": 2660813,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 60,
+            "ano": 2026,
+            "ementa": "Requer ao Tribunal de Contas da União (TCU) informações acerca da fiscalização da instituição e da regulamentação do Encargo Complementar de Recursos (ECR), dos seus impactos econômicos e tarifários sobre os consumidores de energia elétrica e do cumprimento das obrigações de valoração dos custos e benefícios da microgeração e minigeração distribuída, previstas na Lei nº 14.300, de 6 de janeiro de 2022.",
+            "apresentadaEm": "2026-12-01T09:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660813"
+          },
+          {
+            "id": 2660812,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3098,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Ministro de Estado do Meio Ambiente e Mudança do Clima acerca das diretrizes, metas e ações previstas no Plano Clima 2024–2035 relativas à redução do consumo de carne vermelha e ao incentivo à produção e ao consumo de fontes alternativas de proteína, inclusive insetos comestíveis.",
+            "apresentadaEm": "2026-12-01T09:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660812"
+          },
+          {
+            "id": 2660811,
+            "sigla": "INC",
+            "tipo": "Indicação",
+            "numero": 1748,
+            "ano": 2026,
+            "ementa": "Sugere à Procuradoria-Geral da República a adoção de providências para apuração de possíveis ilícitos penais, atos de improbidade administrativa, irregularidades contratuais e danos ao erário relacionados à construção e à gestão do Complexo de Saúde Norte, no Município de São Mateus/ES, financiado parcialmente por operação de crédito internacional de US$ 56 milhões, com garantia da União, incluindo a investigação da eventual responsabilidade de agentes públicos e particulares e a avaliação de medidas cautelares pessoais e patrimoniais legalmente cabíveis.",
+            "apresentadaEm": "2026-12-01T09:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660811"
+          },
+          {
+            "id": 2660809,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 136,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Ministro de Estado do Meio Ambiente e Mudança do Clima acerca das diretrizes, metas e ações previstas no Plano Clima 2024–2035 relativas à redução do consumo de carne vermelha e ao incentivo à produção e ao consumo de fontes alternativas de proteína, inclusive insetos comestíveis.",
+            "apresentadaEm": "2026-12-01T09:43",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660809"
+          },
+          {
             "id": 2660513,
             "sigla": "REQ",
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
@@ -3297,76 +3367,6 @@
             "ementa": "Requer ao Ministro de Estado das Relações Exteriores informações acerca da atuação diplomática brasileira diante da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis interesses protecionistas envolvidos e das providências adotadas para a defesa dos interesses comerciais brasileiros.",
             "apresentadaEm": "2026-11-27T17:50",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660517"
-          },
-          {
-            "id": 2660507,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 132,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado do Meio Ambiente e Mudança do Clima informações acerca dos fundamentos técnicos, científicos e jurídicos da proposta de Instrução Normativa submetida à consulta pública pela Portaria IBAMA nº 214, de 12 de novembro de 2026, bem como dos seus potenciais impactos sobre a criação legalizada de animais silvestres, os empreendimentos regularmente licenciados, a segurança jurídica dos criadores e o combate ao tráfico de animais silvestres no Brasil.",
-            "apresentadaEm": "2026-11-27T17:50",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660507"
-          },
-          {
-            "id": 2660496,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 134,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado das Relações Exteriores informações acerca da atuação diplomática brasileira diante da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis interesses protecionistas envolvidos e das providências adotadas para a defesa dos interesses comerciais brasileiros.",
-            "apresentadaEm": "2026-11-27T17:50",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660496"
-          },
-          {
-            "id": 2660358,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Moção",
-            "numero": 4562,
-            "ano": 2026,
-            "ementa": "Requer a aprovação de Moção de Repúdio às declarações do Presidente da República Francesa, Emmanuel Macron, que qualificou a carne brasileira como “dopada”, desqualificando a produção agropecuária nacional e comprometendo a imagem do Brasil no mercado internacional.",
-            "apresentadaEm": "2026-11-26T16:23",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660358"
-          },
-          {
-            "id": 2660495,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Moção",
-            "numero": 133,
-            "ano": 2026,
-            "ementa": "Requer a aprovação de Moção de Repúdio às declarações do Presidente da República Francesa, Emmanuel Macron, que qualificou a carne brasileira como “dopada”, desqualificando a produção agropecuária nacional e comprometendo a imagem do Brasil no mercado internacional.",
-            "apresentadaEm": "2026-11-26T15:32",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660495"
-          },
-          {
-            "id": 2660365,
-            "sigla": "REQ",
-            "tipo": "Requerimento (Outros)",
-            "numero": 129,
-            "ano": 2026,
-            "ementa": "Requer a aprovação de Moção de Repúdio às declarações do Presidente da República Francesa, Emmanuel Macron, que qualificou a carne brasileira como “dopada”, desqualificando a produção agropecuária nacional e comprometendo a imagem do Brasil no mercado internacional.",
-            "apresentadaEm": "2026-11-26T15:32",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660365"
-          },
-          {
-            "id": 2659227,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Convocação de Ministro de Estado na Comissão (art. 50, CF)",
-            "numero": 127,
-            "ano": 2026,
-            "ementa": "Requer a convocação do Ministro de Estado da Agricultura e Pecuária, André Carlos Alves de Paula Filho, para prestar esclarecimentos acerca das denúncias de fraudes na concessão de crédito rural mediante utilização de imóveis fictícios e registros fundiários fraudulentos, dos indícios de possível atuação de organizações criminosas e corrupção de agentes públicos, bem como das medidas de fiscalização, prevenção de irregularidades e proteção dos recursos destinados às políticas de financiamento agropecuário.",
-            "apresentadaEm": "2026-11-23T19:46",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659227"
-          },
-          {
-            "id": 2658835,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Solicitação de Informação ao TCU pela Comissão",
-            "numero": 399,
-            "ano": 2026,
-            "ementa": "Requer informações ao Tribunal de Contas da União (TCU) acerca das denúncias de fraudes na concessão de financiamentos rurais mediante utilização de imóveis fictícios e registros fundiários fraudulentos, dos indícios de possível atuação de organizações criminosas e participação de agentes públicos e privados, bem como das falhas nos mecanismos de fiscalização, prevenção e combate à corrupção no âmbito das instituições financeiras públicas federais.",
-            "apresentadaEm": "2026-11-23T13:38",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658835"
           }
         ]
       }
@@ -3392,7 +3392,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220529",
       "despesas": {
         "total": 313022.8100000004,
-        "documentos": 1531,
+        "documentos": 1533,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -3889,8 +3889,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1174,
-          "total": 1531
+          "com": 1176,
+          "total": 1533
         }
       },
       "proposicoes": {
@@ -4021,6 +4021,11 @@
             "total": 3
           },
           {
+            "tipo": "Projeto de Decreto Legislativo de Sustação de Atos Normativos do Poder Executivo",
+            "sigla": "PDL",
+            "total": 3
+          },
+          {
             "tipo": "Requerimento de Moção",
             "sigla": "REQ",
             "total": 2
@@ -4046,11 +4051,6 @@
             "total": 2
           },
           {
-            "tipo": "Projeto de Decreto Legislativo de Sustação de Atos Normativos do Poder Executivo",
-            "sigla": "PDL",
-            "total": 2
-          },
-          {
             "tipo": "Requerimento de Redistribuição",
             "sigla": "REQ",
             "total": 1
@@ -4072,6 +4072,16 @@
           }
         ],
         "recentes": [
+          {
+            "id": 2660963,
+            "sigla": "PDL",
+            "tipo": "Projeto de Decreto Legislativo de Sustação de Atos Normativos do Poder Executivo",
+            "numero": 1293,
+            "ano": 2026,
+            "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
+            "apresentadaEm": "2026-12-01T18:23",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660963"
+          },
           {
             "id": 2660785,
             "sigla": "INC",
@@ -4161,16 +4171,6 @@
             "ementa": "Institui o Programa Nacional de Transição Protegida para o Trabalho e o Empreendedorismo — Emprego Sem Medo, estabelece proteção temporária do Programa Bolsa Família para as famílias em processo de inclusão produtiva, cria incentivo condicionado à contratação adicional de trabalhadores e dispõe sobre qualificação, fiscalização, avaliação e responsabilidade fiscal.",
             "apresentadaEm": "2026-11-04T10:24",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650404"
-          },
-          {
-            "id": 2649800,
-            "sigla": "PL",
-            "tipo": "Projeto de Lei",
-            "numero": 5731,
-            "ano": 2026,
-            "ementa": "Altera a legislação eleitoral para instituir o voto distrital misto para a eleição de representantes da Câmara dos Deputados, Assembleias Legislativas, Câmara Legislativa e das Câmaras Municipais dos Municípios com mais de duzentos mil eleitores.",
-            "apresentadaEm": "2026-11-03T14:29",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649800"
           }
         ]
       }
@@ -4196,7 +4196,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
         "total": 567740.3499999999,
-        "documentos": 1968,
+        "documentos": 1969,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4753,7 +4753,7 @@
         ],
         "comprovantes": {
           "com": 1377,
-          "total": 1968
+          "total": 1969
         }
       },
       "proposicoes": {
@@ -5054,7 +5054,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
         "total": 241496.51999999996,
-        "documentos": 2539,
+        "documentos": 2540,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5574,8 +5574,8 @@
           }
         ],
         "comprovantes": {
-          "com": 2258,
-          "total": 2539
+          "com": 2259,
+          "total": 2540
         }
       },
       "proposicoes": {
@@ -5901,7 +5901,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
         "total": 507822.71999999986,
-        "documentos": 1698,
+        "documentos": 1701,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -6439,8 +6439,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1209,
-          "total": 1698
+          "com": 1211,
+          "total": 1701
         }
       },
       "proposicoes": {
@@ -6546,14 +6546,14 @@
             "total": 3
           },
           {
-            "tipo": "Requerimento de Voto de regozijo ou louvor",
-            "sigla": "REQ",
+            "tipo": "Recurso contra parecer terminativo de comissão (Art. 132, § 2º c/c art. 144, caput, RICD)",
+            "sigla": "REC",
             "total": 3
           },
           {
-            "tipo": "Recurso contra parecer terminativo de comissão (Art. 132, § 2º c/c art. 144, caput, RICD)",
-            "sigla": "REC",
-            "total": 2
+            "tipo": "Requerimento de Voto de regozijo ou louvor",
+            "sigla": "REQ",
+            "total": 3
           },
           {
             "tipo": "Processo Interno",
@@ -6617,6 +6617,16 @@
           }
         ],
         "recentes": [
+          {
+            "id": 2660962,
+            "sigla": "REC",
+            "tipo": "Recurso contra parecer terminativo de comissão (Art. 132, § 2º c/c art. 144, caput, RICD)",
+            "numero": 20,
+            "ano": 2026,
+            "ementa": "Recurso contra a Apreciação Terminativa de Comissão do Projeto de Lei nº 4.256 de 2019, que \"Altera a Lei n.º 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento), para autorizar o porte de arma aos agentes de segurança socioeducativos e aos oficiais de justiça.\".",
+            "apresentadaEm": "2026-12-01T18:03",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660962"
+          },
           {
             "id": 2655554,
             "sigla": "REQ",
@@ -6706,16 +6716,6 @@
             "ementa": "Requer adição de texto ao Corpo da Lei, Cap IV, Seção X, Subseção IV, Art 82, § 7",
             "apresentadaEm": "2026-11-16T23:41",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654383"
-          },
-          {
-            "id": 2654369,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 9,
-            "ano": 2026,
-            "ementa": "Requer adição de texto ao Corpo da Lei, Cap XI, Seção II, Art 168.",
-            "apresentadaEm": "2026-11-16T23:34",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654369"
           }
         ]
       }
@@ -6742,7 +6742,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 304491.7000000001,
-        "documentos": 1316,
+        "documentos": 1317,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7184,8 +7184,8 @@
           }
         ],
         "comprovantes": {
-          "com": 989,
-          "total": 1316
+          "com": 990,
+          "total": 1317
         }
       },
       "proposicoes": {

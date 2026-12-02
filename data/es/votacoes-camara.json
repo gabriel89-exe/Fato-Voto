@@ -6,13 +6,13 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-11-30T22:40:37.666Z",
+  "coletadoEm": "2026-12-02T06:59:18.396Z",
   "criterio": {
     "orgao": "Plenário",
     "tipo": "Votações nominais",
     "quantidade": 20,
     "ordem": "As mais recentes primeiro",
-    "sondagens": 457
+    "sondagens": 458
   },
   "votacoes": [
     {
@@ -1508,84 +1508,6 @@
       ]
     },
     {
-      "id": "2645346-18",
-      "data": "2026-09-02",
-      "registradaEm": "2026-09-02T13:53:25",
-      "descricao": "Aprovado o Projeto de Decreto Legislativo nº 995, de 2026 (Aprova a indicação do Sr. Rodrigo Otávio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União). Sim: 404; Não: 61; Abstenção: 1; Total: 466.",
-      "aprovada": true,
-      "proposicao": {
-        "id": 2645346,
-        "sigla": "PDL",
-        "numero": 995,
-        "ano": 2026,
-        "ementa": "Escolhe o Senhor Rodrigo Otávio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do § 2º do art. 73 da Constituição Federal, do inciso II do art. 105 da Lei nº 8.443, de 16 de julho de 1992, e do art. 2º do Decreto Legislativo nº 6, de 1993.",
-        "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645346"
-      },
-      "placar": [
-        {
-          "voto": "Não informado",
-          "total": 466
-        }
-      ],
-      "votantes": 466,
-      "votosDoEstado": [
-        {
-          "idExterno": 204356,
-          "nome": "Amaro Neto",
-          "partido": "PP",
-          "voto": null
-        },
-        {
-          "idExterno": 204355,
-          "nome": "Da Vitoria",
-          "partido": "PP",
-          "voto": null
-        },
-        {
-          "idExterno": 220528,
-          "nome": "Dr. Victor Linhalis",
-          "partido": "PSB",
-          "voto": null
-        },
-        {
-          "idExterno": 178871,
-          "nome": "Evair Vieira de Melo",
-          "partido": "REPUBLICANOS",
-          "voto": null
-        },
-        {
-          "idExterno": 220529,
-          "nome": "Gilson Daniel",
-          "partido": "PODE",
-          "voto": null
-        },
-        {
-          "idExterno": 220526,
-          "nome": "Gilvan da Federal",
-          "partido": "PL",
-          "voto": null
-        },
-        {
-          "idExterno": 178873,
-          "nome": "Helder Salomão",
-          "partido": "PT",
-          "voto": null
-        },
-        {
-          "idExterno": 220530,
-          "nome": "Messias Donato",
-          "partido": "UNIÃO",
-          "voto": null
-        },
-        {
-          "idExterno": 160517,
-          "nome": "Paulo Folletto",
-          "partido": "PSB",
-          "voto": null
-        }
-      ]
-    },
-    {
       "id": "2643915-8",
       "data": "2026-09-01",
       "registradaEm": "2026-09-01T17:57:04",
@@ -1832,6 +1754,74 @@
           "nome": "Paulo Folletto",
           "partido": "PSB",
           "voto": "Sim"
+        }
+      ]
+    },
+    {
+      "id": "2618177-82",
+      "data": "2026-08-12",
+      "registradaEm": "2026-08-12T18:07:21",
+      "descricao": "Rejeitada a Emenda de Plenário nº 1. Sim: 105; Não: 233; Total: 338.",
+      "aprovada": false,
+      "proposicao": {
+        "id": 2618177,
+        "sigla": "PLP",
+        "numero": 114,
+        "ano": 2026,
+        "ementa": "Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no mercado internacional de energia decorrente do conflito no Oriente Médio.",
+        "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618177"
+      },
+      "placar": [
+        {
+          "voto": "Não",
+          "total": 233
+        },
+        {
+          "voto": "Sim",
+          "total": 105
+        },
+        {
+          "voto": "Artigo 17",
+          "total": 1
+        }
+      ],
+      "votantes": 339,
+      "votosDoEstado": [
+        {
+          "idExterno": 204356,
+          "nome": "Amaro Neto",
+          "partido": "PP",
+          "voto": "Não"
+        },
+        {
+          "idExterno": 178871,
+          "nome": "Evair Vieira de Melo",
+          "partido": "REPUBLICANOS",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 220529,
+          "nome": "Gilson Daniel",
+          "partido": "PODE",
+          "voto": "Não"
+        },
+        {
+          "idExterno": 178873,
+          "nome": "Helder Salomão",
+          "partido": "PT",
+          "voto": "Não"
+        },
+        {
+          "idExterno": 220527,
+          "nome": "Jack Rocha",
+          "partido": "PT",
+          "voto": "Não"
+        },
+        {
+          "idExterno": 160517,
+          "nome": "Paulo Folletto",
+          "partido": "PSB",
+          "voto": "Não"
         }
       ]
     }
