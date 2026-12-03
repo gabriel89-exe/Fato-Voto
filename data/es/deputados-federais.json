@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-02T06:56:30.754Z",
+  "coletadoEm": "2026-12-03T11:37:37.091Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -1641,7 +1641,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220528",
       "despesas": {
         "total": 444744.1800000001,
-        "documentos": 1105,
+        "documentos": 1107,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2001,8 +2001,8 @@
           }
         ],
         "glosas": {
-          "quantidade": 84,
-          "valor": 16824.610000000008,
+          "quantidade": 85,
+          "valor": 16862.60000000001,
           "exemplos": [
             {
               "id": "7859304",
@@ -2179,8 +2179,8 @@
           }
         ],
         "comprovantes": {
-          "com": 448,
-          "total": 1105
+          "com": 449,
+          "total": 1107
         }
       },
       "proposicoes": {
@@ -6511,14 +6511,14 @@
             "total": 7
           },
           {
-            "tipo": "Projeto de Lei Complementar",
-            "sigla": "PLP",
+            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
+            "sigla": "REQ",
             "total": 6
           },
           {
-            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
-            "sigla": "REQ",
-            "total": 5
+            "tipo": "Projeto de Lei Complementar",
+            "sigla": "PLP",
+            "total": 6
           },
           {
             "tipo": "Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento",
@@ -6606,6 +6606,11 @@
             "total": 1
           },
           {
+            "tipo": "Projeto de Resolução de Alteração do Regimento e outros",
+            "sigla": "PRC",
+            "total": 1
+          },
+          {
             "tipo": "Requerimento de Apensação",
             "sigla": "REQ",
             "total": 1
@@ -6617,6 +6622,26 @@
           }
         ],
         "recentes": [
+          {
+            "id": 2661740,
+            "sigla": "REQ",
+            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
+            "numero": 4611,
+            "ano": 2026,
+            "ementa": "REQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+            "apresentadaEm": "2026-12-02T20:42",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661740"
+          },
+          {
+            "id": 2661427,
+            "sigla": "PRC",
+            "tipo": "Projeto de Resolução de Alteração do Regimento e outros",
+            "numero": 57,
+            "ano": 2026,
+            "ementa": "Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados para prever o conceito de violência política de gênero e raça e outras disposições correlatas.",
+            "apresentadaEm": "2026-12-02T17:20",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661427"
+          },
           {
             "id": 2660962,
             "sigla": "REC",
@@ -6696,26 +6721,6 @@
             "ementa": "Requer adição de texto ao Anexo III, Seção II, Inciso IV",
             "apresentadaEm": "2026-11-16T23:53",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654388"
-          },
-          {
-            "id": 2654387,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 11,
-            "ano": 2026,
-            "ementa": "Requer adição do Artigo 25-B  ao Corpo da Lei, Cap IV, Seção I",
-            "apresentadaEm": "2026-11-16T23:44",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654387"
-          },
-          {
-            "id": 2654383,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 10,
-            "ano": 2026,
-            "ementa": "Requer adição de texto ao Corpo da Lei, Cap IV, Seção X, Subseção IV, Art 82, § 7",
-            "apresentadaEm": "2026-11-16T23:41",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654383"
           }
         ]
       }
@@ -6742,7 +6747,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 304491.7000000001,
-        "documentos": 1317,
+        "documentos": 1320,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7184,8 +7189,8 @@
           }
         ],
         "comprovantes": {
-          "com": 990,
-          "total": 1317
+          "com": 993,
+          "total": 1320
         }
       },
       "proposicoes": {

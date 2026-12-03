@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-02T06:56:37.489Z",
+  "coletadoEm": "2026-12-03T11:37:45.068Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -3470,6 +3470,16 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "176719",
+          "identificacao": "PEC 25/2026",
+          "sigla": "PEC",
+          "numero": "25",
+          "ano": 2026,
+          "ementa": "Acrescenta os arts. 134-A e 134-B à Constituição Federal, para criar o Conselho Nacional da Defensoria Pública – CNDP e estabelecer suas competências.",
+          "data": "2026-12-02",
+          "autorPrincipal": false
+        },
         {
           "id": "176647",
           "identificacao": "RQS 822/2026",
@@ -8262,7 +8272,7 @@
         },
         {
           "sigla": "PEC",
-          "total": 65
+          "total": 66
         },
         {
           "sigla": "PL",
@@ -11463,6 +11473,70 @@
     }
   ],
   "votacoes": [
+    {
+      "id": "7121-1",
+      "data": "2026-12-02",
+      "materia": "PEC 1/2025",
+      "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+      "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
+      "resultado": "Aprovado",
+      "secreta": false,
+      "votosDoEstado": [
+        {
+          "idExterno": 5953,
+          "nome": "Fabiano Contarato",
+          "partido": "PT",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 631,
+          "nome": "Magno Malta",
+          "partido": "PL",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 5942,
+          "nome": "Marcos do Val",
+          "partido": "AVANTE",
+          "registro": "Sim",
+          "voto": "Sim"
+        }
+      ]
+    },
+    {
+      "id": "7122-2",
+      "data": "2026-12-02",
+      "materia": "PEC 1/2025",
+      "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+      "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
+      "resultado": "Aprovado",
+      "secreta": false,
+      "votosDoEstado": [
+        {
+          "idExterno": 5953,
+          "nome": "Fabiano Contarato",
+          "partido": "PT",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 631,
+          "nome": "Magno Malta",
+          "partido": "PL",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 5942,
+          "nome": "Marcos do Val",
+          "partido": "AVANTE",
+          "registro": "Sim",
+          "voto": "Sim"
+        }
+      ]
+    },
     {
       "id": "7117-1",
       "data": "2026-11-18",
