@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-03T11:37:37.091Z",
+  "coletadoEm": "2026-12-04T18:00:26.789Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -36,7 +36,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
         "total": 263588.1799999997,
-        "documentos": 1139,
+        "documentos": 1142,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -574,8 +574,8 @@
           }
         ],
         "comprovantes": {
-          "com": 740,
-          "total": 1139
+          "com": 743,
+          "total": 1142
         }
       },
       "proposicoes": {
@@ -866,7 +866,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
         "total": 540549.3199999998,
-        "documentos": 1551,
+        "documentos": 1552,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1389,7 +1389,7 @@
         ],
         "comprovantes": {
           "com": 735,
-          "total": 1551
+          "total": 1552
         }
       },
       "proposicoes": {
@@ -1640,19 +1640,19 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220528.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220528",
       "despesas": {
-        "total": 444744.1800000001,
-        "documentos": 1107,
+        "total": 449200.7100000001,
+        "documentos": 1111,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 357117.1800000001,
-            "notas": 357,
+            "valor": 361573.7100000001,
+            "notas": 361,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
                 "cnpjCpf": "02012862000160",
-                "total": 321870.9800000002,
-                "notas": 324,
+                "total": 326327.5100000001,
+                "notas": 328,
                 "outrosNomes": [
                   "TAM"
                 ]
@@ -1959,7 +1959,7 @@
           },
           {
             "competencia": "2026-09",
-            "valor": 3747
+            "valor": 8203.53
           },
           {
             "competencia": "2026-10",
@@ -1970,8 +1970,8 @@
           {
             "nome": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
-            "total": 321870.9800000002,
-            "notas": 324,
+            "total": 326327.5100000001,
+            "notas": 328,
             "outrosNomes": [
               "TAM"
             ]
@@ -2180,7 +2180,7 @@
         ],
         "comprovantes": {
           "com": 449,
-          "total": 1107
+          "total": 1111
         }
       },
       "proposicoes": {
@@ -2442,7 +2442,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 405395.32,
-        "documentos": 1709,
+        "documentos": 1716,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2980,8 +2980,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1231,
-          "total": 1709
+          "com": 1236,
+          "total": 1716
         }
       },
       "proposicoes": {
@@ -3019,7 +3019,7 @@
           {
             "tipo": "Indicação",
             "sigla": "INC",
-            "total": 187
+            "total": 188
           },
           {
             "tipo": "Requerimento de Convocação de Ministro de Estado no Plenário (art. 50, CF)",
@@ -3029,7 +3029,7 @@
           {
             "tipo": "Solicitação de Informação ao TCU",
             "sigla": "SIT",
-            "total": 136
+            "total": 137
           },
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
@@ -3269,6 +3269,26 @@
         ],
         "recentes": [
           {
+            "id": 2661784,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 62,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Tribunal de Contas da União acerca das possíveis irregularidades na contratação direta de escritório privado de advocacia pela Empresa Brasileira de Correios e Telégrafos – ECT, objeto do Processo TC 021.792/2026-7, especialmente quanto à utilização de recursos públicos para eventual defesa de interesses pessoais de dirigentes e ex-dirigentes da estatal.",
+            "apresentadaEm": "2026-12-03T09:46",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661784"
+          },
+          {
+            "id": 2661783,
+            "sigla": "INC",
+            "tipo": "Indicação",
+            "numero": 1767,
+            "ano": 2026,
+            "ementa": "Sugere à Procuradoria-Geral da República a adoção de providências para apurar possíveis ilícitos administrativos, civis e penais relacionados à contratação direta de escritório privado de\nadvocacia pela Empresa Brasileira de Correios e Telégrafos – ECT, no valor de R$ 800.000,00.",
+            "apresentadaEm": "2026-12-03T09:46",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661783"
+          },
+          {
             "id": 2660832,
             "sigla": "RIC",
             "tipo": "Requerimento de Informação",
@@ -3347,26 +3367,6 @@
             "ementa": "Requer ao Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços informações acerca dos impactos econômicos e comerciais decorrentes das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, bem como das providências adotadas para a defesa da competitividade nacional.",
             "apresentadaEm": "2026-11-27T18:15",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660513"
-          },
-          {
-            "id": 2660497,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 135,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços informações acerca dos impactos econômicos e comerciais decorrentes das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, bem como das providências adotadas para a defesa da competitividade nacional.",
-            "apresentadaEm": "2026-11-27T18:15",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660497"
-          },
-          {
-            "id": 2660517,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 134,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado das Relações Exteriores informações acerca da atuação diplomática brasileira diante da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis interesses protecionistas envolvidos e das providências adotadas para a defesa dos interesses comerciais brasileiros.",
-            "apresentadaEm": "2026-11-27T17:50",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660517"
           }
         ]
       }
@@ -4196,7 +4196,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
         "total": 567740.3499999999,
-        "documentos": 1969,
+        "documentos": 1974,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4752,8 +4752,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1377,
-          "total": 1969
+          "com": 1382,
+          "total": 1974
         }
       },
       "proposicoes": {
@@ -5900,12 +5900,12 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
-        "total": 507822.71999999986,
-        "documentos": 1701,
+        "total": 507822.7199999999,
+        "documentos": 1708,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 420948.71999999986,
+            "valor": 420948.7199999999,
             "notas": 336,
             "fornecedores": [
               {
@@ -6439,8 +6439,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1211,
-          "total": 1701
+          "com": 1217,
+          "total": 1708
         }
       },
       "proposicoes": {
@@ -7571,7 +7571,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1139,
+        "documentos": 1140,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -8091,8 +8091,8 @@
           }
         ],
         "comprovantes": {
-          "com": 693,
-          "total": 1139
+          "com": 694,
+          "total": 1140
         }
       },
       "proposicoes": {
