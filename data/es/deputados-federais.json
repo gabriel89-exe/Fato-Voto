@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-04T18:00:26.789Z",
+  "coletadoEm": "2026-12-05T18:00:20.185Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -5613,7 +5613,7 @@
           {
             "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
             "sigla": "REC",
-            "total": 16
+            "total": 17
           },
           {
             "tipo": "Proposta de Emenda à Constituição",
@@ -5778,6 +5778,16 @@
         ],
         "recentes": [
           {
+            "id": 2662352,
+            "sigla": "REC",
+            "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
+            "numero": 21,
+            "ano": 2026,
+            "ementa": "Recurso contra a tramitação conclusiva do Projeto de Lei nº 344/2026, que altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da OAB), para delimitar o impedimento ao exercício da advocacia pelos membros do Poder Legislativo exclusivamente contra a Fazenda Pública que os remunere.",
+            "apresentadaEm": "2026-12-04T15:33",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662352"
+          },
+          {
             "id": 2660404,
             "sigla": "PL",
             "tipo": "Projeto de Lei",
@@ -5866,16 +5876,6 @@
             "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
             "apresentadaEm": "2026-11-13T18:29",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653946"
-          },
-          {
-            "id": 2653945,
-            "sigla": "PL",
-            "tipo": "Projeto de Lei",
-            "numero": 5853,
-            "ano": 2026,
-            "ementa": "Dispõe sobre a incidência do Imposto de Renda Retido na Fonte sobre os rendimentos de títulos e valores mobiliários.",
-            "apresentadaEm": "2026-11-13T18:29",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653945"
           }
         ]
       }
@@ -6488,7 +6488,7 @@
           {
             "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
             "sigla": "REC",
-            "total": 12
+            "total": 13
           },
           {
             "tipo": "Proposta de Emenda à Constituição",
@@ -6623,6 +6623,16 @@
         ],
         "recentes": [
           {
+            "id": 2662352,
+            "sigla": "REC",
+            "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
+            "numero": 21,
+            "ano": 2026,
+            "ementa": "Recurso contra a tramitação conclusiva do Projeto de Lei nº 344/2026, que altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da OAB), para delimitar o impedimento ao exercício da advocacia pelos membros do Poder Legislativo exclusivamente contra a Fazenda Pública que os remunere.",
+            "apresentadaEm": "2026-12-04T15:33",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662352"
+          },
+          {
             "id": 2661740,
             "sigla": "REQ",
             "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
@@ -6711,16 +6721,6 @@
             "ementa": "Requer adição ao texto do Corpo da Lei, Cap IV, Seção X, Subseção V, Art 83, § 5",
             "apresentadaEm": "2026-11-16T23:57",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654389"
-          },
-          {
-            "id": 2654388,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 12,
-            "ano": 2026,
-            "ementa": "Requer adição de texto ao Anexo III, Seção II, Inciso IV",
-            "apresentadaEm": "2026-11-16T23:53",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654388"
           }
         ]
       }
