@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-06T17:54:09.488Z",
+  "coletadoEm": "2026-12-07T22:54:27.009Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -866,7 +866,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
         "total": 540549.3199999998,
-        "documentos": 1552,
+        "documentos": 1565,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1388,8 +1388,8 @@
           }
         ],
         "comprovantes": {
-          "com": 735,
-          "total": 1552
+          "com": 748,
+          "total": 1565
         }
       },
       "proposicoes": {
@@ -2442,7 +2442,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 405395.32,
-        "documentos": 1716,
+        "documentos": 1717,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2980,8 +2980,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1236,
-          "total": 1716
+          "com": 1237,
+          "total": 1717
         }
       },
       "proposicoes": {
@@ -2989,7 +2989,7 @@
           {
             "tipo": "Requerimento de Informação",
             "sigla": "RIC",
-            "total": 340
+            "total": 341
           },
           {
             "tipo": "Requerimento de Registro de Frente Parlamentar na Câmara dos Deputados",
@@ -3029,7 +3029,7 @@
           {
             "tipo": "Solicitação de Informação ao TCU",
             "sigla": "SIT",
-            "total": 137
+            "total": 138
           },
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
@@ -3269,6 +3269,26 @@
         ],
         "recentes": [
           {
+            "id": 2662621,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 63,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Tribunal de Contas da União acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, especialmente quanto à inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
+            "apresentadaEm": "2026-12-07T18:05",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662621"
+          },
+          {
+            "id": 2662620,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3140,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Ministro de Estado da Fazenda acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais da proposta de inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, integrante do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
+            "apresentadaEm": "2026-12-07T18:05",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662620"
+          },
+          {
             "id": 2661784,
             "sigla": "SIT",
             "tipo": "Solicitação de Informação ao TCU",
@@ -3347,26 +3367,6 @@
             "ementa": "Sugere à Procuradoria-Geral da República a adoção de providências para apuração de possíveis ilícitos penais, atos de improbidade administrativa, irregularidades contratuais e danos ao erário relacionados à construção e à gestão do Complexo de Saúde Norte, no Município de São Mateus/ES, financiado parcialmente por operação de crédito internacional de US$ 56 milhões, com garantia da União, incluindo a investigação da eventual responsabilidade de agentes públicos e particulares e a avaliação de medidas cautelares pessoais e patrimoniais legalmente cabíveis.",
             "apresentadaEm": "2026-12-01T09:51",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660811"
-          },
-          {
-            "id": 2660809,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 136,
-            "ano": 2026,
-            "ementa": "Solicita informações ao Ministro de Estado do Meio Ambiente e Mudança do Clima acerca das diretrizes, metas e ações previstas no Plano Clima 2024–2035 relativas à redução do consumo de carne vermelha e ao incentivo à produção e ao consumo de fontes alternativas de proteína, inclusive insetos comestíveis.",
-            "apresentadaEm": "2026-12-01T09:43",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660809"
-          },
-          {
-            "id": 2660513,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 133,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços informações acerca dos impactos econômicos e comerciais decorrentes das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, bem como das providências adotadas para a defesa da competitividade nacional.",
-            "apresentadaEm": "2026-11-27T18:15",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660513"
           }
         ]
       }
@@ -5901,7 +5901,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
         "total": 507822.7199999999,
-        "documentos": 1708,
+        "documentos": 1710,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -6439,8 +6439,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1217,
-          "total": 1708
+          "com": 1219,
+          "total": 1710
         }
       },
       "proposicoes": {
@@ -7571,7 +7571,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1140,
+        "documentos": 1141,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -8091,8 +8091,8 @@
           }
         ],
         "comprovantes": {
-          "com": 694,
-          "total": 1140
+          "com": 695,
+          "total": 1141
         }
       },
       "proposicoes": {

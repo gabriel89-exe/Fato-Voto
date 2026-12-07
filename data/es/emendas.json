@@ -11,11 +11,11 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-05T18:10:50.055Z",
+  "coletadoEm": "2026-12-07T23:06:39.622Z",
   "recorte": "Emendas cujo autor é o próprio parlamentar, nos anos da legislatura 57. Emendas de bancada estadual e de comissão não têm autor individual e não entram aqui.",
   "conferencia": {
     "aprovada": true,
-    "conferidoEm": "2026-12-05T18:10:50.040Z",
+    "conferidoEm": "2026-12-07T23:06:39.599Z",
     "provas": [
       "o valor vem da consulta por código da emenda, não da consulta por nome",
       "cada emenda é lida duas vezes, e as duas leituras têm de concordar",
@@ -33,8 +33,8 @@
     },
     "Senador": {
       "bancada": 3,
-      "medianaEmpenhado": 256096126.07999998,
-      "menor": 198342694.72,
+      "medianaEmpenhado": 257305126.07999998,
+      "menor": 198349374.72,
       "maior": 270029619.49
     }
   },
@@ -52,8 +52,8 @@
         "valoresPublicados": true,
         "totais": {
           "empenhado": 147435605.15,
-          "liquidado": 120632012.12,
-          "pago": 119233712.12,
+          "liquidado": 124181686.12,
+          "pago": 120632012.12,
           "restosInscritos": 7315177.04,
           "restosCancelados": 1555.92,
           "restosPagos": 16344643.89
@@ -81,7 +81,7 @@
             "ano": 2026,
             "quantidade": 9,
             "empenhado": 40184738.15,
-            "pago": 29392221.97
+            "pago": 30790521.97
           }
         ],
         "porFuncao": [
@@ -101,7 +101,7 @@
             "nome": "Desporto e lazer",
             "quantidade": 7,
             "empenhado": 26176091.85,
-            "pago": 6129626
+            "pago": 7527926
           },
           {
             "nome": "Cultura",
@@ -139,7 +139,7 @@
             "nome": "ESPÍRITO SANTO (UF)",
             "quantidade": 7,
             "empenhado": 26176091.85,
-            "pago": 6129626
+            "pago": 7527926
           },
           {
             "nome": "ARACRUZ - ES",
@@ -177,7 +177,7 @@
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 18,
             "empenhado": 106859279.03,
-            "pago": 78757644
+            "pago": 80155944
           },
           {
             "nome": "Emenda Individual - Transferências Especiais",
@@ -288,8 +288,8 @@
             "funcao": "Desporto e lazer",
             "subfuncao": "Desporto comunitário",
             "empenhado": 7536500,
-            "liquidado": 3289100,
-            "pago": 1890800,
+            "liquidado": 3689100,
+            "pago": 3289100,
             "paginaOficial": "https://portaldatransparencia.gov.br/emendas/detalhe?codigoEmenda=202639120009"
           },
           {
@@ -334,8 +334,8 @@
         "valoresPublicados": true,
         "totais": {
           "empenhado": 139047404.35,
-          "liquidado": 120471341.9,
-          "pago": 119879678.39,
+          "liquidado": 122471341.9,
+          "pago": 120075678.39,
           "restosInscritos": 8717070.68,
           "restosCancelados": 0,
           "restosPagos": 7408132.32
@@ -363,7 +363,7 @@
             "ano": 2026,
             "quantidade": 7,
             "empenhado": 38395896.35,
-            "pago": 30332673.39
+            "pago": 30528673.39
           }
         ],
         "porFuncao": [
@@ -401,7 +401,7 @@
             "nome": "Desporto e lazer",
             "quantidade": 4,
             "empenhado": 2386985.6,
-            "pago": 320985.6
+            "pago": 516985.6
           },
           {
             "nome": "Assistência social",
@@ -439,7 +439,7 @@
             "nome": "ESPÍRITO SANTO (UF)",
             "quantidade": 10,
             "empenhado": 10732317.35,
-            "pago": 2091101.39
+            "pago": 2287101.3899999997
           },
           {
             "nome": "JERÔNIMO MONTEIRO - ES",
@@ -465,7 +465,7 @@
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 25,
             "empenhado": 103526228.35,
-            "pago": 84468492.39
+            "pago": 84664492.39
           },
           {
             "nome": "Emenda Individual - Transferências Especiais",
@@ -623,7 +623,7 @@
         "totais": {
           "empenhado": 114753210.42,
           "liquidado": 102665549.10000001,
-          "pago": 102273549.10000001,
+          "pago": 102665549.10000001,
           "restosInscritos": 8692758.37,
           "restosCancelados": 393.2,
           "restosPagos": 5887793.71
@@ -645,7 +645,7 @@
             "ano": 2026,
             "quantidade": 5,
             "empenhado": 40106640,
-            "pago": 36970640
+            "pago": 37362640
           }
         ],
         "porFuncao": [
@@ -665,7 +665,7 @@
             "nome": "Desporto e lazer",
             "quantidade": 4,
             "empenhado": 9924638.36,
-            "pago": 2028638.24
+            "pago": 2420638.24
           },
           {
             "nome": "Agricultura",
@@ -697,7 +697,7 @@
             "nome": "MÚLTIPLO",
             "quantidade": 13,
             "empenhado": 91067471.50999999,
-            "pago": 83825094.15
+            "pago": 84217094.15
           },
           {
             "nome": "ESPÍRITO SANTO (UF)",
@@ -717,7 +717,7 @@
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 19,
             "empenhado": 71499435.27,
-            "pago": 59166152.95
+            "pago": 59558152.95
           },
           {
             "nome": "Emenda Individual - Transferências Especiais",
@@ -874,7 +874,7 @@
         "valoresPublicados": true,
         "totais": {
           "empenhado": 147278764.45999998,
-          "liquidado": 136156360.07,
+          "liquidado": 141282364.07,
           "pago": 136156360.07,
           "restosInscritos": 4888909.78,
           "restosCancelados": 0,
@@ -1144,8 +1144,8 @@
         "valoresPublicados": true,
         "totais": {
           "empenhado": 113333732.42,
-          "liquidado": 90037475.42,
-          "pago": 89449475.42,
+          "liquidado": 95596510.42,
+          "pago": 90037475.42,
           "restosInscritos": 12085349.06,
           "restosCancelados": 367090.39,
           "restosPagos": 8188722.34
@@ -1167,7 +1167,7 @@
             "ano": 2026,
             "quantidade": 11,
             "empenhado": 39412682.4,
-            "pago": 27692379.4
+            "pago": 28280379.4
           }
         ],
         "porFuncao": [
@@ -1193,7 +1193,7 @@
             "nome": "Desporto e lazer",
             "quantidade": 5,
             "empenhado": 3093896.8699999996,
-            "pago": 204142.4
+            "pago": 792142.4
           },
           {
             "nome": "Ciência e Tecnologia",
@@ -1243,7 +1243,7 @@
             "nome": "ESPÍRITO SANTO (UF)",
             "quantidade": 10,
             "empenhado": 9098788.28,
-            "pago": 2365943.42
+            "pago": 2953943.42
           },
           {
             "nome": "Nacional",
@@ -1257,7 +1257,7 @@
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 28,
             "empenhado": 77404461.28,
-            "pago": 53663675.42
+            "pago": 54251675.42
           },
           {
             "nome": "Emenda Individual - Transferências Especiais",
@@ -1303,7 +1303,7 @@
             "funcao": "Saúde",
             "subfuncao": "Atenção básica",
             "empenhado": 10597471,
-            "liquidado": 9940068,
+            "liquidado": 10497103,
             "pago": 9940068,
             "paginaOficial": "https://portaldatransparencia.gov.br/emendas/detalhe?codigoEmenda=202643830003"
           },
@@ -1381,7 +1381,7 @@
             "funcao": "Saúde",
             "subfuncao": "Assistência hospitalar e ambulatorial",
             "empenhado": 5002000,
-            "liquidado": 0,
+            "liquidado": 5002000,
             "pago": 0,
             "paginaOficial": "https://portaldatransparencia.gov.br/emendas/detalhe?codigoEmenda=202643830002"
           },
@@ -1980,9 +1980,9 @@
           "empenhado": 99590343.39,
           "liquidado": 52961292.97,
           "pago": 52765292.97,
-          "restosInscritos": 26124663.049999997,
+          "restosInscritos": 26099462.049999997,
           "restosCancelados": 0,
-          "restosPagos": 29358401.11
+          "restosPagos": 29383602.11
         },
         "porAno": [
           {
@@ -2260,8 +2260,8 @@
         "valoresPublicados": true,
         "totais": {
           "empenhado": 114845841.44,
-          "liquidado": 89710429.63,
-          "pago": 88080159.63,
+          "liquidado": 98178204.63,
+          "pago": 89710159.63,
           "restosInscritos": 6154744.53,
           "restosCancelados": 0,
           "restosPagos": 5539484.6899999995
@@ -2283,7 +2283,7 @@
             "ano": 2026,
             "quantidade": 10,
             "empenhado": 39702985.45,
-            "pago": 22631691.86
+            "pago": 24261691.86
           }
         ],
         "porFuncao": [
@@ -2303,13 +2303,13 @@
             "nome": "Desporto e lazer",
             "quantidade": 3,
             "empenhado": 8460784,
-            "pago": 2521777.7800000003
+            "pago": 3501777.7800000003
           },
           {
             "nome": "Assistência social",
             "quantidade": 3,
             "empenhado": 4399999.99,
-            "pago": 2899999.99
+            "pago": 3549999.99
           },
           {
             "nome": "Comércio e serviços",
@@ -2353,7 +2353,7 @@
             "nome": "ESPÍRITO SANTO (UF)",
             "quantidade": 8,
             "empenhado": 10604049.45,
-            "pago": 3928637.86
+            "pago": 5558637.859999999
           }
         ],
         "porTipo": [
@@ -2361,7 +2361,7 @@
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 22,
             "empenhado": 77098091.44,
-            "pago": 50417909.63
+            "pago": 52047909.63
           },
           {
             "nome": "Emenda Individual - Transferências Especiais",
@@ -2446,7 +2446,7 @@
             "funcao": "Saúde",
             "subfuncao": "Assistência hospitalar e ambulatorial",
             "empenhado": 8505098,
-            "liquidado": 850000,
+            "liquidado": 8505098,
             "pago": 850000,
             "paginaOficial": "https://portaldatransparencia.gov.br/emendas/detalhe?codigoEmenda=202644330002"
           },
@@ -2472,7 +2472,7 @@
             "funcao": "Saúde",
             "subfuncao": "Atenção básica",
             "empenhado": 4995254,
-            "liquidado": 3697200,
+            "liquidado": 4197147,
             "pago": 3697200,
             "paginaOficial": "https://portaldatransparencia.gov.br/emendas/detalhe?codigoEmenda=202644330004"
           },
@@ -2517,7 +2517,7 @@
         "quantidade": 23,
         "valoresPublicados": true,
         "totais": {
-          "empenhado": 111507081.11,
+          "empenhado": 112450931.66999999,
           "liquidado": 106460912.15,
           "pago": 106460912.15,
           "restosInscritos": 3966877,
@@ -2540,7 +2540,7 @@
           {
             "ano": 2026,
             "quantidade": 7,
-            "empenhado": 37459769.96,
+            "empenhado": 38403620.519999996,
             "pago": 36475478
           }
         ],
@@ -2558,16 +2558,16 @@
             "pago": 43689725.15
           },
           {
+            "nome": "Comércio e serviços",
+            "quantidade": 2,
+            "empenhado": 2228142.52,
+            "pago": 300000
+          },
+          {
             "nome": "Assistência social",
             "quantidade": 2,
             "empenhado": 2135000,
             "pago": 2135000
-          },
-          {
-            "nome": "Comércio e serviços",
-            "quantidade": 2,
-            "empenhado": 1284291.96,
-            "pago": 300000
           },
           {
             "nome": "Agricultura",
@@ -2598,7 +2598,7 @@
           {
             "nome": "MÚLTIPLO",
             "quantidade": 15,
-            "empenhado": 107607110.11,
+            "empenhado": 108550960.66999999,
             "pago": 103560941.15
           },
           {
@@ -2624,7 +2624,7 @@
           {
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 20,
-            "empenhado": 67707596.96000001,
+            "empenhado": 68651447.52,
             "pago": 62771187
           },
           {
@@ -2781,9 +2781,9 @@
         "quantidade": 71,
         "valoresPublicados": true,
         "totais": {
-          "empenhado": 256096126.07999998,
+          "empenhado": 257305126.07999998,
           "liquidado": 167324299.6,
-          "pago": 167097080.8,
+          "pago": 167293080.8,
           "restosInscritos": 65485564.38,
           "restosCancelados": 3169563.3299999996,
           "restosPagos": 46968437.5
@@ -2810,8 +2810,8 @@
           {
             "ano": 2026,
             "quantidade": 17,
-            "empenhado": 62608634.49,
-            "pago": 53235640
+            "empenhado": 63817634.49,
+            "pago": 53431640
           }
         ],
         "porFuncao": [
@@ -2837,7 +2837,7 @@
             "nome": "Desporto e lazer",
             "quantidade": 6,
             "empenhado": 13977029.06,
-            "pago": 656647.04
+            "pago": 852647.04
           },
           {
             "nome": "Cultura",
@@ -2852,21 +2852,21 @@
             "pago": 14000
           },
           {
+            "nome": "Organização agrária",
+            "quantidade": 6,
+            "empenhado": 8069513.1,
+            "pago": 641828.74
+          },
+          {
             "nome": "Múltiplo",
             "quantidade": 2,
             "empenhado": 7530379.529999999,
             "pago": 480723.33
           },
           {
-            "nome": "Organização agrária",
-            "quantidade": 6,
-            "empenhado": 7010513.1,
-            "pago": 641828.74
-          },
-          {
             "nome": "Agricultura",
             "quantidade": 3,
-            "empenhado": 6184977.65,
+            "empenhado": 6334977.65,
             "pago": 4140661
           },
           {
@@ -2916,13 +2916,13 @@
           {
             "nome": "MÚLTIPLO",
             "quantidade": 45,
-            "empenhado": 235564888.13,
-            "pago": 159877770.37
+            "empenhado": 236623888.13,
+            "pago": 160073770.37
           },
           {
             "nome": "ESPÍRITO SANTO (UF)",
             "quantidade": 21,
-            "empenhado": 18331264.21,
+            "empenhado": 18481264.21,
             "pago": 6982489.74
           },
           {
@@ -2954,8 +2954,8 @@
           {
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 71,
-            "empenhado": 256096126.07999998,
-            "pago": 167097080.8
+            "empenhado": 257305126.07999998,
+            "pago": 167293080.8
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -3105,8 +3105,8 @@
         "quantidade": 35,
         "valoresPublicados": true,
         "totais": {
-          "empenhado": 198342694.72,
-          "liquidado": 136121726.72,
+          "empenhado": 198349374.72,
+          "liquidado": 136074963.61,
           "pago": 135463469,
           "restosInscritos": 24256290.26,
           "restosCancelados": 348381,
@@ -3128,7 +3128,7 @@
           {
             "ano": 2026,
             "quantidade": 12,
-            "empenhado": 64377960.72,
+            "empenhado": 64384640.72,
             "pago": 37556434
           }
         ],
@@ -3166,7 +3166,7 @@
           {
             "nome": "Segurança pública",
             "quantidade": 4,
-            "empenhado": 3180910.7199999997,
+            "empenhado": 3187590.7199999997,
             "pago": 500000
           },
           {
@@ -3192,7 +3192,7 @@
           {
             "nome": "Nacional",
             "quantidade": 6,
-            "empenhado": 3438878.7199999997,
+            "empenhado": 3445558.7199999997,
             "pago": 500000
           },
           {
@@ -3206,7 +3206,7 @@
           {
             "nome": "Emenda Individual - Transferências com Finalidade Definida",
             "quantidade": 32,
-            "empenhado": 142055844.72,
+            "empenhado": 142062524.72,
             "pago": 79364619
           },
           {

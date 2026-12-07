@@ -9,7 +9,7 @@
     "idEleicao": "20322002026",
     "uf": "ES"
   },
-  "coletadoEm": "2026-12-06T17:52:53.746Z",
+  "coletadoEm": "2026-12-07T22:52:25.505Z",
   "total": 577,
   "candidaturas": [
     {
@@ -4798,7 +4798,7 @@
           "cargo": "Senador",
           "partido": "PR",
           "uf": "ES",
-          "resultado": "Suplente"
+          "resultado": "Concorrendo"
         }
       ],
       "primeiraCandidatura": false,
@@ -11443,7 +11443,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PSB",
           "uf": "ES",
-          "resultado": "Suplente"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2012,
@@ -16806,7 +16806,7 @@
           "cargo": "Vice-prefeito",
           "partido": "PDT",
           "uf": "56065",
-          "resultado": "Suplente"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2012,
@@ -26469,7 +26469,7 @@
           "cargo": "Vereador",
           "partido": "PP",
           "uf": "57118",
-          "resultado": "Suplente"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2014,
@@ -36020,7 +36020,7 @@
         {
           "ano": 2014,
           "cargo": "Deputado Estadual",
-          "partido": "PEN",
+          "partido": "PATRIOTA",
           "uf": "ES",
           "resultado": "Eleito por média"
         },
@@ -55854,7 +55854,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PRB",
           "uf": "ES",
-          "resultado": "Suplente"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2014,
