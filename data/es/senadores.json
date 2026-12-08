@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-07T22:54:36.339Z",
+  "coletadoEm": "2026-12-08T21:23:54.594Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -28,6 +28,16 @@
         "fim": "2027-01-31"
       },
       "materias": [
+        {
+          "id": "176771",
+          "identificacao": "REQ 18/2026 - CSP",
+          "sigla": "REQ",
+          "numero": "18",
+          "ano": 2026,
+          "ementa": "Requer, nos termos do art. 93, I, do Regimento Interno do Senado Federal, a realização de audiência pública, com o objetivo de instruir o PL 3272/2024, que “altera a Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento), para autorizar o porte de arma de fogo para as mulheres sob medida protetiva de urgência”. ",
+          "data": "2026-12-08",
+          "autorPrincipal": true
+        },
         {
           "id": "176625",
           "identificacao": "R.S 9/2026",
@@ -3006,7 +3016,7 @@
           "ano": 2023,
           "ementa": "Urgência para o PRS nº 24/2023.",
           "data": "2023-03-14",
-          "autorPrincipal": false
+          "autorPrincipal": true
         },
         {
           "id": "156224",
@@ -3016,7 +3026,7 @@
           "ano": 2023,
           "ementa": "Urgência para o PRS nº 24/2023.",
           "data": "2023-03-14",
-          "autorPrincipal": true
+          "autorPrincipal": false
         },
         {
           "id": "156391",
@@ -3426,7 +3436,7 @@
         },
         {
           "sigla": "REQ",
-          "total": 75
+          "total": 76
         },
         {
           "sigla": "PL",

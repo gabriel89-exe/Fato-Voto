@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-07T22:54:27.009Z",
+  "coletadoEm": "2026-12-08T21:23:44.311Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -865,19 +865,19 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/204355.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
-        "total": 540549.3199999998,
+        "total": 540018.8999999998,
         "documentos": 1565,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 540234.3199999998,
-            "notas": 502,
+            "valor": 539703.8999999998,
+            "notas": 501,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
                 "cnpjCpf": "02012862000160",
-                "total": 430676.24000000017,
-                "notas": 390,
+                "total": 430145.8200000002,
+                "notas": 389,
                 "outrosNomes": [
                   "TAM"
                 ]
@@ -1175,15 +1175,15 @@
           },
           {
             "competencia": "2026-09",
-            "valor": 13727
+            "valor": 13196.58
           }
         ],
         "fornecedores": [
           {
             "nome": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
-            "total": 430941.24000000017,
-            "notas": 392,
+            "total": 430410.8200000002,
+            "notas": 391,
             "outrosNomes": [
               "TAM",
               "Cia Aérea - TAM"
@@ -1388,7 +1388,7 @@
           }
         ],
         "comprovantes": {
-          "com": 748,
+          "com": 749,
           "total": 1565
         }
       },
@@ -3014,7 +3014,7 @@
           {
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
             "sigla": "REQ",
-            "total": 202
+            "total": 203
           },
           {
             "tipo": "Indicação",
@@ -3044,7 +3044,7 @@
           {
             "tipo": "Requerimento para envio de Solicitação de Informação ao TCU pela Comissão",
             "sigla": "REQ",
-            "total": 112
+            "total": 113
           },
           {
             "tipo": "Requerimento de Moção",
@@ -3289,6 +3289,26 @@
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662620"
           },
           {
+            "id": 2662650,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
+            "numero": 140,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Ministro de Estado da Fazenda acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais da proposta de inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, integrante do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
+            "apresentadaEm": "2026-12-07T17:14",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662650"
+          },
+          {
+            "id": 2662646,
+            "sigla": "REQ",
+            "tipo": "Requerimento para envio de Solicitação de Informação ao TCU pela Comissão",
+            "numero": 139,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Tribunal de Contas da União acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, especialmente quanto à inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
+            "apresentadaEm": "2026-12-07T17:14",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662646"
+          },
+          {
             "id": 2661784,
             "sigla": "SIT",
             "tipo": "Solicitação de Informação ao TCU",
@@ -3347,26 +3367,6 @@
             "ementa": "Requer ao Tribunal de Contas da União (TCU) informações acerca da fiscalização da instituição e da regulamentação do Encargo Complementar de Recursos (ECR), dos seus impactos econômicos e tarifários sobre os consumidores de energia elétrica e do cumprimento das obrigações de valoração dos custos e benefícios da microgeração e minigeração distribuída, previstas na Lei nº 14.300, de 6 de janeiro de 2022.",
             "apresentadaEm": "2026-12-01T09:51",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660813"
-          },
-          {
-            "id": 2660812,
-            "sigla": "RIC",
-            "tipo": "Requerimento de Informação",
-            "numero": 3098,
-            "ano": 2026,
-            "ementa": "Solicita informações ao Ministro de Estado do Meio Ambiente e Mudança do Clima acerca das diretrizes, metas e ações previstas no Plano Clima 2024–2035 relativas à redução do consumo de carne vermelha e ao incentivo à produção e ao consumo de fontes alternativas de proteína, inclusive insetos comestíveis.",
-            "apresentadaEm": "2026-12-01T09:51",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660812"
-          },
-          {
-            "id": 2660811,
-            "sigla": "INC",
-            "tipo": "Indicação",
-            "numero": 1748,
-            "ano": 2026,
-            "ementa": "Sugere à Procuradoria-Geral da República a adoção de providências para apuração de possíveis ilícitos penais, atos de improbidade administrativa, irregularidades contratuais e danos ao erário relacionados à construção e à gestão do Complexo de Saúde Norte, no Município de São Mateus/ES, financiado parcialmente por operação de crédito internacional de US$ 56 milhões, com garantia da União, incluindo a investigação da eventual responsabilidade de agentes públicos e particulares e a avaliação de medidas cautelares pessoais e patrimoniais legalmente cabíveis.",
-            "apresentadaEm": "2026-12-01T09:51",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660811"
           }
         ]
       }
@@ -3392,7 +3392,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220529",
       "despesas": {
         "total": 313022.8100000004,
-        "documentos": 1533,
+        "documentos": 1536,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -3889,8 +3889,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1176,
-          "total": 1533
+          "com": 1179,
+          "total": 1536
         }
       },
       "proposicoes": {
@@ -5054,7 +5054,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
         "total": 241496.51999999996,
-        "documentos": 2540,
+        "documentos": 2546,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5574,8 +5574,8 @@
           }
         ],
         "comprovantes": {
-          "com": 2259,
-          "total": 2540
+          "com": 2265,
+          "total": 2546
         }
       },
       "proposicoes": {
@@ -7571,7 +7571,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1141,
+        "documentos": 1142,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -8091,8 +8091,8 @@
           }
         ],
         "comprovantes": {
-          "com": 695,
-          "total": 1141
+          "com": 696,
+          "total": 1142
         }
       },
       "proposicoes": {
