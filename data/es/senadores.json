@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-08T21:23:54.594Z",
+  "coletadoEm": "2026-12-10T00:06:57.584Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -29,6 +29,16 @@
       },
       "materias": [
         {
+          "id": "176900",
+          "identificacao": "PEC 27/2026",
+          "sigla": "PEC",
+          "numero": "27",
+          "ano": 2026,
+          "ementa": "Altera a Constituição Federal para assegurar aos membros de Poder e aos agentes públicos o direito à licença à gestante e à licença-paternidade.",
+          "data": "2026-12-09",
+          "autorPrincipal": false
+        },
+        {
           "id": "176771",
           "identificacao": "REQ 18/2026 - CSP",
           "sigla": "REQ",
@@ -37,6 +47,16 @@
           "ementa": "Requer, nos termos do art. 93, I, do Regimento Interno do Senado Federal, a realização de audiência pública, com o objetivo de instruir o PL 3272/2024, que “altera a Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento), para autorizar o porte de arma de fogo para as mulheres sob medida protetiva de urgência”. ",
           "data": "2026-12-08",
           "autorPrincipal": true
+        },
+        {
+          "id": "176820",
+          "identificacao": "PEC 26/2026",
+          "sigla": "PEC",
+          "numero": "26",
+          "ano": 2026,
+          "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+          "data": "2026-12-08",
+          "autorPrincipal": false
         },
         {
           "id": "176625",
@@ -3016,7 +3036,7 @@
           "ano": 2023,
           "ementa": "Urgência para o PRS nº 24/2023.",
           "data": "2023-03-14",
-          "autorPrincipal": true
+          "autorPrincipal": false
         },
         {
           "id": "156224",
@@ -3026,7 +3046,7 @@
           "ano": 2023,
           "ementa": "Urgência para o PRS nº 24/2023.",
           "data": "2023-03-14",
-          "autorPrincipal": false
+          "autorPrincipal": true
         },
         {
           "id": "156391",
@@ -3444,7 +3464,7 @@
         },
         {
           "sigla": "PEC",
-          "total": 26
+          "total": 28
         },
         {
           "sigla": "R.S",
@@ -3480,6 +3500,26 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "176878",
+          "identificacao": "REQ 19/2026 - CSP",
+          "sigla": "REQ",
+          "numero": "19",
+          "ano": 2026,
+          "ementa": "Requer, nos termos do art. 58, § 2º, inciso V, da Constituição Federal, e dos arts. 90, incisos V, IX, X e XIII, 104-F e 142 do Regimento Interno do Senado Federal, a realização de diligência externa desta Comissão de Segurança Pública ao 19º Batalhão de Polícia Militar do Distrito Federal, conhecido como Papudinha, em Brasília, onde se encontra custodiado o Senhor DANIEL BUENO VORCARO, ex-controlador do Banco Master, com o objetivo de ouvi-lo, com a sua anuência e na presença de sua defesa técnica, sobre as alegações, por ele apresentadas ao Supremo Tribunal Federal, de pressões e obstáculos que teriam impedido o avanço de sua colaboração premiada, bem como sobre a atuação dos órgãos de segurança pública na apuração do caso Banco Master.",
+          "data": "2026-12-09",
+          "autorPrincipal": false
+        },
+        {
+          "id": "176879",
+          "identificacao": "REQ 20/2026 - CSP",
+          "sigla": "REQ",
+          "numero": "20",
+          "ano": 2026,
+          "ementa": "Requer os termos do art. 58, § 2º, incisos II e V, da Constituição Federal, e dos arts. 93, inciso II, e 104-F do Regimento Interno do Senado Federal, a realização de audiência pública nesta Comissão de Segurança Pública, com o convite aos Senhores DANIELMOSTARDEIRO COLA e WEDSON CAJÉ LOPES, Delegados de Polícia Federal, para que prestem esclarecimentos sobre as circunstâncias de sua dispensa das funções de chefia na Coordenação-Geral de Repressão à Corrupção, Crimes Financeiros e Lavagem de Dinheiro da Polícia Federal, ocorrida logo após a entrega dos relatórios sobre as menções a Ministros do Supremo Tribunal Federal encontradas no material apreendido com Daniel Vorcaro, no âmbito do caso Banco Master.",
+          "data": "2026-12-09",
+          "autorPrincipal": false
+        },
         {
           "id": "176719",
           "identificacao": "PEC 25/2026",
@@ -8278,7 +8318,7 @@
         },
         {
           "sigla": "REQ",
-          "total": 84
+          "total": 86
         },
         {
           "sigla": "PEC",
@@ -11483,6 +11523,38 @@
     }
   ],
   "votacoes": [
+    {
+      "id": "7124-1",
+      "data": "2026-12-09",
+      "materia": "PLP 80/2026",
+      "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+      "descricao": "Votação nominal do Projeto de Lei Complementar nº 80, de 2026, nos termos do parecer.",
+      "resultado": "Aprovado",
+      "secreta": false,
+      "votosDoEstado": [
+        {
+          "idExterno": 5953,
+          "nome": "Fabiano Contarato",
+          "partido": "PT",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 631,
+          "nome": "Magno Malta",
+          "partido": "PL",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 5942,
+          "nome": "Marcos do Val",
+          "partido": "AVANTE",
+          "registro": "NCom",
+          "voto": "NCom"
+        }
+      ]
+    },
     {
       "id": "7121-1",
       "data": "2026-12-02",

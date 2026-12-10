@@ -9,7 +9,7 @@
     "idEleicao": "20322002026",
     "uf": "ES"
   },
-  "coletadoEm": "2026-12-08T21:22:22.453Z",
+  "coletadoEm": "2026-12-10T00:05:17.356Z",
   "total": 577,
   "candidaturas": [
     {
@@ -1193,7 +1193,7 @@
           "cargo": "Vice-Governador",
           "partido": "PSTU",
           "uf": "MA",
-          "resultado": "Não eleito"
+          "resultado": "Concorrendo"
         }
       ],
       "primeiraCandidatura": false,
@@ -6057,7 +6057,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PSDB",
           "uf": "ES",
-          "resultado": "Média"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -8757,7 +8757,7 @@
           "cargo": "Deputado Federal",
           "partido": "PSB",
           "uf": "ES",
-          "resultado": "Média"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2006,
@@ -11457,7 +11457,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PSB",
           "uf": "ES",
-          "resultado": "Eleito"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -13159,7 +13159,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PV",
           "uf": "ES",
-          "resultado": "Média"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -24612,7 +24612,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PSDB",
           "uf": "ES",
-          "resultado": "Não eleito"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -26490,7 +26490,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PP",
           "uf": "ES",
-          "resultado": "Não eleito"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -29543,7 +29543,7 @@
           "cargo": "Deputado Estadual",
           "partido": "PDT",
           "uf": "ES",
-          "resultado": "Eleito"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -30947,7 +30947,7 @@
           "cargo": "Deputado Federal",
           "partido": "PT do B",
           "uf": "ES",
-          "resultado": "Suplente"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,
@@ -46133,7 +46133,7 @@
           "cargo": "Deputado Federal",
           "partido": "PTB",
           "uf": "ES",
-          "resultado": "Média"
+          "resultado": "Concorrendo"
         },
         {
           "ano": 2008,

@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-08T21:23:44.311Z",
+  "coletadoEm": "2026-12-10T00:06:37.937Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -2442,7 +2442,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 405395.32,
-        "documentos": 1717,
+        "documentos": 1718,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2980,8 +2980,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1237,
-          "total": 1717
+          "com": 1238,
+          "total": 1718
         }
       },
       "proposicoes": {
@@ -3014,7 +3014,7 @@
           {
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
             "sigla": "REQ",
-            "total": 203
+            "total": 204
           },
           {
             "tipo": "Indicação",
@@ -3034,7 +3034,7 @@
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
             "sigla": "REQ",
-            "total": 128
+            "total": 129
           },
           {
             "tipo": "Requerimento de Sessão Solene",
@@ -3049,7 +3049,7 @@
           {
             "tipo": "Requerimento de Moção",
             "sigla": "REQ",
-            "total": 76
+            "total": 77
           },
           {
             "tipo": "Emenda na Comissão",
@@ -3074,7 +3074,7 @@
           {
             "tipo": "Requerimento (Outros)",
             "sigla": "REQ",
-            "total": 53
+            "total": 54
           },
           {
             "tipo": "Sugestão de Emenda à LDO - Comissões",
@@ -4196,7 +4196,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
         "total": 567740.3499999999,
-        "documentos": 1974,
+        "documentos": 1976,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4752,8 +4752,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1382,
-          "total": 1974
+          "com": 1384,
+          "total": 1976
         }
       },
       "proposicoes": {
@@ -6747,7 +6747,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 304491.7000000001,
-        "documentos": 1320,
+        "documentos": 1321,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7189,8 +7189,8 @@
           }
         ],
         "comprovantes": {
-          "com": 993,
-          "total": 1320
+          "com": 994,
+          "total": 1321
         }
       },
       "proposicoes": {
@@ -7571,7 +7571,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1142,
+        "documentos": 1143,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -8091,8 +8091,8 @@
           }
         ],
         "comprovantes": {
-          "com": 696,
-          "total": 1142
+          "com": 697,
+          "total": 1143
         }
       },
       "proposicoes": {
