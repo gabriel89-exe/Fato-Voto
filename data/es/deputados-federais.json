@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-10T00:06:37.937Z",
+  "coletadoEm": "2026-12-11T02:39:43.131Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -866,7 +866,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
         "total": 540018.8999999998,
-        "documentos": 1565,
+        "documentos": 1567,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1388,8 +1388,8 @@
           }
         ],
         "comprovantes": {
-          "com": 749,
-          "total": 1565
+          "com": 751,
+          "total": 1567
         }
       },
       "proposicoes": {
@@ -2442,7 +2442,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 405395.32,
-        "documentos": 1718,
+        "documentos": 1720,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2980,8 +2980,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1238,
-          "total": 1718
+          "com": 1240,
+          "total": 1720
         }
       },
       "proposicoes": {
@@ -2989,7 +2989,7 @@
           {
             "tipo": "Requerimento de Informação",
             "sigla": "RIC",
-            "total": 341
+            "total": 343
           },
           {
             "tipo": "Requerimento de Registro de Frente Parlamentar na Câmara dos Deputados",
@@ -3029,7 +3029,7 @@
           {
             "tipo": "Solicitação de Informação ao TCU",
             "sigla": "SIT",
-            "total": 138
+            "total": 139
           },
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
@@ -3269,6 +3269,36 @@
         ],
         "recentes": [
           {
+            "id": 2664298,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 68,
+            "ano": 2026,
+            "ementa": "Requer informações ao Tribunal de Contas da União acerca das fiscalizações relativas à aplicação de recursos públicos na realização da 30ª Conferência das Nações Unidas sobre Mudanças Climáticas (COP30), bem como sobre eventual restrição de acesso, retenção ou classificação sigilosa de relatórios de auditoria produzidos pela Controladoria-Geral da União (CGU).",
+            "apresentadaEm": "2026-12-10T14:46",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664298"
+          },
+          {
+            "id": 2664297,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3183,
+            "ano": 2026,
+            "ementa": "Requer informações ao Ministro de Estado da Fazenda acerca dos indícios de conluio empresarial e simulação de competitividade em procedimentos licitatórios promovidos pelo Banco do Brasil S.A., estimados em R$ 105,7 milhões, destinados à aquisição de portas giratórias detectoras de metais.",
+            "apresentadaEm": "2026-12-10T14:44",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664297"
+          },
+          {
+            "id": 2664296,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3182,
+            "ano": 2026,
+            "ementa": "Solicita informações ao Ministro de Estado da Fazenda acerca da origem dos recursos financeiros, da capacidade de pagamento e dos riscos fiscais decorrentes da contratação de R$ 538,3 milhões pela Empresa Brasileira de Correios e Telégrafos – ECT – para a aquisição de até 63.815 computadores, especialmente quanto à eventual utilização de recursos provenientes de operações de crédito garantidas pela União.",
+            "apresentadaEm": "2026-12-10T14:44",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664296"
+          },
+          {
             "id": 2662621,
             "sigla": "SIT",
             "tipo": "Solicitação de Informação ao TCU",
@@ -3337,36 +3367,6 @@
             "ementa": "Requer ao Ministro de Estado da Agricultura e Pecuária informações acerca da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis fundamentos protecionistas dessas medidas, dos prejuízos econômicos à cadeia produtiva nacional e das providências adotadas pelo Governo Federal para o restabelecimento das relações comerciais.",
             "apresentadaEm": "2026-12-01T11:27",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660832"
-          },
-          {
-            "id": 2660873,
-            "sigla": "REQ",
-            "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
-            "numero": 137,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado da Agricultura e Pecuária informações acerca da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis fundamentos protecionistas dessas medidas, dos prejuízos econômicos à cadeia produtiva nacional e das providências adotadas pelo Governo Federal para o restabelecimento das relações comerciais.",
-            "apresentadaEm": "2026-12-01T11:00",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660873"
-          },
-          {
-            "id": 2660814,
-            "sigla": "SIT",
-            "tipo": "Solicitação de Informação ao TCU",
-            "numero": 61,
-            "ano": 2026,
-            "ementa": "Solicita ao Tribunal de Contas da União informações acerca da fiscalização da aplicação dos recursos provenientes de operação de crédito externo, com garantia da União, destinados à construção do Complexo de Saúde Norte, no Município de São Mateus, Estado do Espírito Santo, bem como dos riscos financeiros decorrentes dos atrasos e das possíveis irregularidades na execução do empreendimento.",
-            "apresentadaEm": "2026-12-01T09:51",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660814"
-          },
-          {
-            "id": 2660813,
-            "sigla": "SIT",
-            "tipo": "Solicitação de Informação ao TCU",
-            "numero": 60,
-            "ano": 2026,
-            "ementa": "Requer ao Tribunal de Contas da União (TCU) informações acerca da fiscalização da instituição e da regulamentação do Encargo Complementar de Recursos (ECR), dos seus impactos econômicos e tarifários sobre os consumidores de energia elétrica e do cumprimento das obrigações de valoração dos custos e benefícios da microgeração e minigeração distribuída, previstas na Lei nº 14.300, de 6 de janeiro de 2022.",
-            "apresentadaEm": "2026-12-01T09:51",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660813"
           }
         ]
       }
@@ -5651,14 +5651,14 @@
             "total": 6
           },
           {
-            "tipo": "Requerimento de Urgência (Art. 155 do RICD)",
+            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
             "sigla": "REQ",
             "total": 5
           },
           {
-            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
+            "tipo": "Requerimento de Urgência (Art. 155 do RICD)",
             "sigla": "REQ",
-            "total": 4
+            "total": 5
           },
           {
             "tipo": "Requerimento de Instituição de CPI",
@@ -5778,6 +5778,16 @@
         ],
         "recentes": [
           {
+            "id": 2664586,
+            "sigla": "REQ",
+            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
+            "numero": 4663,
+            "ano": 2026,
+            "ementa": "Requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+            "apresentadaEm": "2026-12-10T17:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664586"
+          },
+          {
             "id": 2662352,
             "sigla": "REC",
             "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
@@ -5866,16 +5876,6 @@
             "ementa": "Altera a Lei nº 9.249, de 26 de dezembro de 1995, para elevar a alíquota do Imposto de Renda Retido na Fonte incidente sobre os juros sobre o capital próprio.",
             "apresentadaEm": "2026-11-13T18:29",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653947"
-          },
-          {
-            "id": 2653946,
-            "sigla": "PL",
-            "tipo": "Projeto de Lei",
-            "numero": 5854,
-            "ano": 2026,
-            "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-            "apresentadaEm": "2026-11-13T18:29",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653946"
           }
         ]
       }
@@ -6506,14 +6506,14 @@
             "total": 8
           },
           {
-            "tipo": "Requerimento de Instituição de CPI",
-            "sigla": "RCP",
+            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
+            "sigla": "REQ",
             "total": 7
           },
           {
-            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
-            "sigla": "REQ",
-            "total": 6
+            "tipo": "Requerimento de Instituição de CPI",
+            "sigla": "RCP",
+            "total": 7
           },
           {
             "tipo": "Projeto de Lei Complementar",
@@ -6623,6 +6623,16 @@
         ],
         "recentes": [
           {
+            "id": 2664586,
+            "sigla": "REQ",
+            "tipo": "Requerimento de Quebra de Interstício para Inclusão de Matéria na Ordem do Dia",
+            "numero": 4663,
+            "ano": 2026,
+            "ementa": "Requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+            "apresentadaEm": "2026-12-10T17:51",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664586"
+          },
+          {
             "id": 2662352,
             "sigla": "REC",
             "tipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
@@ -6711,16 +6721,6 @@
             "ementa": "Requer adição de texto ao Corpo da Lei, Cap IV, Seção X, Subseção IV, Art 82, § 7",
             "apresentadaEm": "2026-11-16T23:59",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654390"
-          },
-          {
-            "id": 2654389,
-            "sigla": "SLD",
-            "tipo": "Sugestão de Emenda à LDO - Comissões",
-            "numero": 13,
-            "ano": 2026,
-            "ementa": "Requer adição ao texto do Corpo da Lei, Cap IV, Seção X, Subseção V, Art 83, § 5",
-            "apresentadaEm": "2026-11-16T23:57",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654389"
           }
         ]
       }
