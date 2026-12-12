@@ -9,7 +9,7 @@
     "idEleicao": "20322002026",
     "uf": "ES"
   },
-  "coletadoEm": "2026-12-11T02:37:37.836Z",
+  "coletadoEm": "2026-12-12T02:28:27.842Z",
   "total": 577,
   "candidaturas": [
     {
@@ -26631,7 +26631,7 @@
         "nome": "PARTIDO LIBERAL"
       },
       "coligacao": "PL",
-      "situacaoRegistro": "Deferido com recurso",
+      "situacaoRegistro": "Deferido em prazo recursal ou com recurso",
       "situacaoCandidatura": "Consta da urna",
       "apto": true,
       "disputaReeleicao": false,
@@ -35795,7 +35795,7 @@
         "nome": "MOVIMENTO DEMOCRÁTICO BRASILEIRO"
       },
       "coligacao": "MDB",
-      "situacaoRegistro": "Deferido com recurso",
+      "situacaoRegistro": "Deferido em prazo recursal ou com recurso",
       "situacaoCandidatura": "Consta da urna",
       "apto": true,
       "disputaReeleicao": false,
@@ -54715,7 +54715,7 @@
         "nome": "DEMOCRATA"
       },
       "coligacao": "DEMOCRATA",
-      "situacaoRegistro": "Deferido com recurso",
+      "situacaoRegistro": "Deferido em prazo recursal ou com recurso",
       "situacaoCandidatura": "Consta da urna",
       "apto": true,
       "disputaReeleicao": false,

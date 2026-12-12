@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-11T02:39:43.131Z",
+  "coletadoEm": "2026-12-12T02:29:39.496Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 359209.0650000002,
@@ -36,7 +36,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
         "total": 263588.1799999997,
-        "documentos": 1142,
+        "documentos": 1146,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -574,8 +574,8 @@
           }
         ],
         "comprovantes": {
-          "com": 743,
-          "total": 1142
+          "com": 747,
+          "total": 1146
         }
       },
       "proposicoes": {
@@ -865,19 +865,19 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/204355.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
-        "total": 540018.8999999998,
-        "documentos": 1567,
+        "total": 539531.8399999999,
+        "documentos": 1566,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 539703.8999999998,
-            "notas": 501,
+            "valor": 539216.8399999999,
+            "notas": 500,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
                 "cnpjCpf": "02012862000160",
-                "total": 430145.8200000002,
-                "notas": 389,
+                "total": 429658.7600000002,
+                "notas": 388,
                 "outrosNomes": [
                   "TAM"
                 ]
@@ -1175,15 +1175,15 @@
           },
           {
             "competencia": "2026-09",
-            "valor": 13196.58
+            "valor": 12709.52
           }
         ],
         "fornecedores": [
           {
             "nome": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
-            "total": 430410.8200000002,
-            "notas": 391,
+            "total": 429923.7600000002,
+            "notas": 390,
             "outrosNomes": [
               "TAM",
               "Cia Aérea - TAM"
@@ -1389,7 +1389,7 @@
         ],
         "comprovantes": {
           "com": 751,
-          "total": 1567
+          "total": 1566
         }
       },
       "proposicoes": {
@@ -3002,14 +3002,14 @@
             "total": 215
           },
           {
-            "tipo": "Requerimento de Audiência Pública",
-            "sigla": "REQ",
+            "tipo": "Projeto de Lei",
+            "sigla": "PL",
             "total": 210
           },
           {
-            "tipo": "Projeto de Lei",
-            "sigla": "PL",
-            "total": 206
+            "tipo": "Requerimento de Audiência Pública",
+            "sigla": "REQ",
+            "total": 210
           },
           {
             "tipo": "Requerimento para envio de Requerimento de Informação pela Comissão",
@@ -4196,7 +4196,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
         "total": 567740.3499999999,
-        "documentos": 1976,
+        "documentos": 1977,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4752,8 +4752,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1384,
-          "total": 1976
+          "com": 1385,
+          "total": 1977
         }
       },
       "proposicoes": {
@@ -5054,7 +5054,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
         "total": 241496.51999999996,
-        "documentos": 2546,
+        "documentos": 2548,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5574,8 +5574,8 @@
           }
         ],
         "comprovantes": {
-          "com": 2265,
-          "total": 2546
+          "com": 2267,
+          "total": 2548
         }
       },
       "proposicoes": {
@@ -5598,7 +5598,7 @@
           {
             "tipo": "Projeto de Lei",
             "sigla": "PL",
-            "total": 70
+            "total": 72
           },
           {
             "tipo": "Requerimento de Redistribuição",
@@ -5901,7 +5901,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
         "total": 507822.7199999999,
-        "documentos": 1710,
+        "documentos": 1711,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -6439,8 +6439,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1219,
-          "total": 1710
+          "com": 1220,
+          "total": 1711
         }
       },
       "proposicoes": {
@@ -6747,7 +6747,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 304491.7000000001,
-        "documentos": 1321,
+        "documentos": 1327,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7189,8 +7189,8 @@
           }
         ],
         "comprovantes": {
-          "com": 994,
-          "total": 1321
+          "com": 1000,
+          "total": 1327
         }
       },
       "proposicoes": {
