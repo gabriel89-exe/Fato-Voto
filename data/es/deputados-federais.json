@@ -6,12 +6,12 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-14T00:56:12.608Z",
+  "coletadoEm": "2026-12-15T06:40:21.066Z",
   "referencia": {
     "bancada": 10,
-    "medianaDespesas": 359209.0650000002,
-    "menor": 241496.51999999996,
-    "maior": 567740.3499999999
+    "medianaDespesas": 359543.5650000002,
+    "menor": 244641.05999999997,
+    "maior": 571487.3499999999
   },
   "parlamentares": [
     {
@@ -35,8 +35,8 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/204356.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
-        "total": 263588.1799999997,
-        "documentos": 1146,
+        "total": 264235.1799999997,
+        "documentos": 1147,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -121,14 +121,14 @@
           },
           {
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 10353.720000000001,
-            "notas": 30,
+            "valor": 11000.720000000001,
+            "notas": 31,
             "fornecedores": [
               {
                 "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
                 "cnpjCpf": "00530352000159",
-                "total": 10353.720000000001,
-                "notas": 30,
+                "total": 11000.720000000001,
+                "notas": 31,
                 "outrosNomes": []
               }
             ],
@@ -357,6 +357,10 @@
           {
             "competencia": "2026-10",
             "valor": 647
+          },
+          {
+            "competencia": "2026-11",
+            "valor": 647
           }
         ],
         "fornecedores": [
@@ -390,8 +394,8 @@
           {
             "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
-            "total": 10353.720000000001,
-            "notas": 30,
+            "total": 11000.720000000001,
+            "notas": 31,
             "outrosNomes": []
           }
         ],
@@ -575,7 +579,7 @@
         ],
         "comprovantes": {
           "com": 747,
-          "total": 1146
+          "total": 1147
         }
       },
       "proposicoes": {
@@ -866,7 +870,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
         "total": 539531.8399999999,
-        "documentos": 1566,
+        "documentos": 1569,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1388,8 +1392,8 @@
           }
         ],
         "comprovantes": {
-          "com": 751,
-          "total": 1566
+          "com": 753,
+          "total": 1569
         }
       },
       "proposicoes": {
@@ -1640,8 +1644,8 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220528.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220528",
       "despesas": {
-        "total": 449200.7100000001,
-        "documentos": 1111,
+        "total": 452947.7100000001,
+        "documentos": 1112,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1724,14 +1728,14 @@
           },
           {
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 87627,
-            "notas": 41,
+            "valor": 91374,
+            "notas": 42,
             "fornecedores": [
               {
                 "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
                 "cnpjCpf": "00530352000159",
-                "total": 87627,
-                "notas": 41,
+                "total": 91374,
+                "notas": 42,
                 "outrosNomes": []
               }
             ],
@@ -1964,6 +1968,10 @@
           {
             "competencia": "2026-10",
             "valor": 3747
+          },
+          {
+            "competencia": "2026-11",
+            "valor": 3747
           }
         ],
         "fornecedores": [
@@ -1979,8 +1987,8 @@
           {
             "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
-            "total": 87627,
-            "notas": 41,
+            "total": 91374,
+            "notas": 42,
             "outrosNomes": []
           },
           {
@@ -2180,7 +2188,7 @@
         ],
         "comprovantes": {
           "com": 449,
-          "total": 1111
+          "total": 1112
         }
       },
       "proposicoes": {
@@ -2441,8 +2449,8 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/178871.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
-        "total": 405395.32,
-        "documentos": 1720,
+        "total": 406064.32,
+        "documentos": 1722,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2527,14 +2535,14 @@
           },
           {
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 14199,
-            "notas": 27,
+            "valor": 14868,
+            "notas": 28,
             "fornecedores": [
               {
                 "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
                 "cnpjCpf": "00530352000159",
-                "total": 14199,
-                "notas": 27,
+                "total": 14868,
+                "notas": 28,
                 "outrosNomes": []
               }
             ],
@@ -2763,6 +2771,10 @@
           {
             "competencia": "2026-10",
             "valor": 6142.76
+          },
+          {
+            "competencia": "2026-11",
+            "valor": 669
           }
         ],
         "fornecedores": [
@@ -2796,8 +2808,8 @@
           {
             "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
-            "total": 14199,
-            "notas": 27,
+            "total": 14868,
+            "notas": 28,
             "outrosNomes": []
           }
         ],
@@ -2980,8 +2992,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1240,
-          "total": 1720
+          "com": 1241,
+          "total": 1722
         }
       },
       "proposicoes": {
@@ -3019,7 +3031,7 @@
           {
             "tipo": "Indicação",
             "sigla": "INC",
-            "total": 188
+            "total": 189
           },
           {
             "tipo": "Requerimento de Convocação de Ministro de Estado no Plenário (art. 50, CF)",
@@ -3029,12 +3041,12 @@
           {
             "tipo": "Solicitação de Informação ao TCU",
             "sigla": "SIT",
-            "total": 139
+            "total": 141
           },
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
             "sigla": "REQ",
-            "total": 129
+            "total": 131
           },
           {
             "tipo": "Requerimento de Sessão Solene",
@@ -3044,7 +3056,7 @@
           {
             "tipo": "Requerimento para envio de Solicitação de Informação ao TCU pela Comissão",
             "sigla": "REQ",
-            "total": 113
+            "total": 116
           },
           {
             "tipo": "Requerimento de Moção",
@@ -3269,6 +3281,36 @@
         ],
         "recentes": [
           {
+            "id": 2664944,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 71,
+            "ano": 2026,
+            "ementa": "Requer o encaminhamento de solicitação de informações ao Tribunal de Contas da União (TCU) acerca das operações cambiais realizadas nos dias antecedentes e subsequentes ao anúncio da escolha de Luiz Carlos Trabuco Cappi para o Ministério da Fazenda, com vistas à apuração de eventuais movimentações financeiras atípicas, da regularidade das intervenções do Banco Central do Brasil e de possíveis vantagens econômicas decorrentes do acesso antecipado a informações relevantes ainda não divulgadas ao mercado.",
+            "apresentadaEm": "2026-12-14T13:47",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664944"
+          },
+          {
+            "id": 2664943,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 70,
+            "ano": 2026,
+            "ementa": "Solicita ao Tribunal de Contas da União informações acerca da extensão, destinação, ocupação, produtividade e situação patrimonial dos imóveis rurais sob domínio, posse, gestão ou administração do Instituto Nacional de Colonização e Reforma Agrária – Incra.",
+            "apresentadaEm": "2026-12-14T13:47",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664943"
+          },
+          {
+            "id": 2664942,
+            "sigla": "INC",
+            "tipo": "Indicação",
+            "numero": 1824,
+            "ano": 2026,
+            "ementa": "Sugere à Procuradoria Geral da República a adoção de providências investigativas destinadas à apuração de eventuais irregularidades nas operações cambiais realizadas antes e depois do anúncio da escolha de Luiz Carlos Trabuco Cappi para o Ministério da Fazenda, especialmente quanto à possível utilização indevida de informações privilegiadas e à obtenção de vantagens econômicas indevidas.",
+            "apresentadaEm": "2026-12-14T13:47",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664942"
+          },
+          {
             "id": 2664298,
             "sigla": "SIT",
             "tipo": "Solicitação de Informação ao TCU",
@@ -3337,36 +3379,6 @@
             "ementa": "Solicita informações ao Tribunal de Contas da União acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, especialmente quanto à inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
             "apresentadaEm": "2026-12-07T17:14",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662646"
-          },
-          {
-            "id": 2661784,
-            "sigla": "SIT",
-            "tipo": "Solicitação de Informação ao TCU",
-            "numero": 62,
-            "ano": 2026,
-            "ementa": "Solicita informações ao Tribunal de Contas da União acerca das possíveis irregularidades na contratação direta de escritório privado de advocacia pela Empresa Brasileira de Correios e Telégrafos – ECT, objeto do Processo TC 021.792/2026-7, especialmente quanto à utilização de recursos públicos para eventual defesa de interesses pessoais de dirigentes e ex-dirigentes da estatal.",
-            "apresentadaEm": "2026-12-03T09:46",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661784"
-          },
-          {
-            "id": 2661783,
-            "sigla": "INC",
-            "tipo": "Indicação",
-            "numero": 1767,
-            "ano": 2026,
-            "ementa": "Sugere à Procuradoria-Geral da República a adoção de providências para apurar possíveis ilícitos administrativos, civis e penais relacionados à contratação direta de escritório privado de\nadvocacia pela Empresa Brasileira de Correios e Telégrafos – ECT, no valor de R$ 800.000,00.",
-            "apresentadaEm": "2026-12-03T09:46",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661783"
-          },
-          {
-            "id": 2660832,
-            "sigla": "RIC",
-            "tipo": "Requerimento de Informação",
-            "numero": 3100,
-            "ano": 2026,
-            "ementa": "Requer ao Ministro de Estado da Agricultura e Pecuária informações acerca da manutenção das restrições impostas pela União Europeia às exportações brasileiras de produtos de origem animal, dos possíveis fundamentos protecionistas dessas medidas, dos prejuízos econômicos à cadeia produtiva nacional e das providências adotadas pelo Governo Federal para o restabelecimento das relações comerciais.",
-            "apresentadaEm": "2026-12-01T11:27",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660832"
           }
         ]
       }
@@ -3392,7 +3404,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220529",
       "despesas": {
         "total": 313022.8100000004,
-        "documentos": 1536,
+        "documentos": 1538,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -3889,8 +3901,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1179,
-          "total": 1536
+          "com": 1181,
+          "total": 1538
         }
       },
       "proposicoes": {
@@ -4066,12 +4078,27 @@
             "total": 1
           },
           {
+            "tipo": "Relatório",
+            "sigla": "REL",
+            "total": 1
+          },
+          {
             "tipo": "Projeto de Resolução de Alteração do Regimento e outros",
             "sigla": "PRC",
             "total": 1
           }
         ],
         "recentes": [
+          {
+            "id": 2664921,
+            "sigla": "REL",
+            "tipo": "Relatório",
+            "numero": 1,
+            "ano": 2026,
+            "ementa": "Relatório da Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais.",
+            "apresentadaEm": "2026-12-14T12:52",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664921"
+          },
           {
             "id": 2660963,
             "sigla": "PDL",
@@ -4161,16 +4188,6 @@
             "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, e a Lei nº 9.532, de 10 de dezembro de 1997, para permitir a dedução das contribuições associativas e sindicais destinadas a entidades representativas de trabalhadores, de servidores públicos e de empregados públicos na determinação da base de cálculo do Imposto sobre a Renda das Pessoas Físicas.",
             "apresentadaEm": "2026-11-04T16:23",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650845"
-          },
-          {
-            "id": 2650404,
-            "sigla": "PL",
-            "tipo": "Projeto de Lei",
-            "numero": 5748,
-            "ano": 2026,
-            "ementa": "Institui o Programa Nacional de Transição Protegida para o Trabalho e o Empreendedorismo — Emprego Sem Medo, estabelece proteção temporária do Programa Bolsa Família para as famílias em processo de inclusão produtiva, cria incentivo condicionado à contratação adicional de trabalhadores e dispõe sobre qualificação, fiscalização, avaliação e responsabilidade fiscal.",
-            "apresentadaEm": "2026-11-04T10:24",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650404"
           }
         ]
       }
@@ -4195,8 +4212,8 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220526.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
-        "total": 567740.3499999999,
-        "documentos": 1977,
+        "total": 571487.3499999999,
+        "documentos": 1978,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4281,14 +4298,14 @@
           },
           {
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 110682.81,
-            "notas": 41,
+            "valor": 114429.81,
+            "notas": 42,
             "fornecedores": [
               {
                 "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
                 "cnpjCpf": "00530352000159",
-                "total": 110682.81,
-                "notas": 41,
+                "total": 114429.81,
+                "notas": 42,
                 "outrosNomes": []
               }
             ],
@@ -4534,6 +4551,10 @@
           {
             "competencia": "2026-10",
             "valor": 3747
+          },
+          {
+            "competencia": "2026-11",
+            "valor": 3747
           }
         ],
         "fornecedores": [
@@ -4550,8 +4571,8 @@
           {
             "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
-            "total": 110682.81,
-            "notas": 41,
+            "total": 114429.81,
+            "notas": 42,
             "outrosNomes": []
           },
           {
@@ -4733,6 +4754,15 @@
             "documento": null
           },
           {
+            "id": "5714",
+            "data": null,
+            "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
+            "valor": 3747,
+            "fornecedor": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
+            "cnpjCpf": "00530352000159",
+            "documento": null
+          },
+          {
             "id": "B613B235-598F-41DD-9260-D2E4CE1FBC04",
             "data": "2026-08-10",
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4740,20 +4770,11 @@
             "fornecedor": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
             "documento": null
-          },
-          {
-            "id": "FC132317-B3EB-422A-B65B-492463C72C43",
-            "data": "2026-04-15",
-            "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 3347.89,
-            "fornecedor": "LATAM Airlines Brasil",
-            "cnpjCpf": "02012862000160",
-            "documento": null
           }
         ],
         "comprovantes": {
           "com": 1385,
-          "total": 1977
+          "total": 1978
         }
       },
       "proposicoes": {
@@ -5053,8 +5074,8 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/178873.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
-        "total": 241496.51999999996,
-        "documentos": 2548,
+        "total": 244641.05999999997,
+        "documentos": 2553,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5130,14 +5151,14 @@
           },
           {
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 110454.38999999996,
-            "notas": 42,
+            "valor": 113598.92999999995,
+            "notas": 43,
             "fornecedores": [
               {
                 "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
                 "cnpjCpf": "00530352000159",
-                "total": 110454.38999999996,
-                "notas": 42,
+                "total": 113598.92999999995,
+                "notas": 43,
                 "outrosNomes": []
               }
             ],
@@ -5366,6 +5387,10 @@
           {
             "competencia": "2026-10",
             "valor": 3144.54
+          },
+          {
+            "competencia": "2026-11",
+            "valor": 3144.54
           }
         ],
         "fornecedores": [
@@ -5381,8 +5406,8 @@
           {
             "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
-            "total": 110454.38999999996,
-            "notas": 42,
+            "total": 113598.92999999995,
+            "notas": 43,
             "outrosNomes": []
           },
           {
@@ -5564,18 +5589,18 @@
             "documento": null
           },
           {
-            "id": "5293",
+            "id": "5707",
             "data": null,
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 3095.71,
+            "valor": 3144.54,
             "fornecedor": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
             "documento": null
           }
         ],
         "comprovantes": {
-          "com": 2267,
-          "total": 2548
+          "com": 2271,
+          "total": 2553
         }
       },
       "proposicoes": {
@@ -5900,8 +5925,8 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
-        "total": 507822.7199999999,
-        "documentos": 1711,
+        "total": 510469.7199999999,
+        "documentos": 1712,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5984,14 +6009,14 @@
           },
           {
             "tipo": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-            "valor": 86874,
-            "notas": 42,
+            "valor": 89521,
+            "notas": 43,
             "fornecedores": [
               {
                 "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
                 "cnpjCpf": "00530352000159",
-                "total": 86874,
-                "notas": 42,
+                "total": 89521,
+                "notas": 43,
                 "outrosNomes": []
               }
             ],
@@ -6224,6 +6249,10 @@
           {
             "competencia": "2026-10",
             "valor": 2647
+          },
+          {
+            "competencia": "2026-11",
+            "valor": 2647
           }
         ],
         "fornecedores": [
@@ -6239,8 +6268,8 @@
           {
             "nome": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
             "cnpjCpf": "00530352000159",
-            "total": 86874,
-            "notas": 42,
+            "total": 89521,
+            "notas": 43,
             "outrosNomes": []
           },
           {
@@ -6440,7 +6469,7 @@
         ],
         "comprovantes": {
           "com": 1220,
-          "total": 1711
+          "total": 1712
         }
       },
       "proposicoes": {
@@ -6747,7 +6776,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 304491.7000000001,
-        "documentos": 1327,
+        "documentos": 1330,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7189,8 +7218,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1000,
-          "total": 1327
+          "com": 1003,
+          "total": 1330
         }
       },
       "proposicoes": {

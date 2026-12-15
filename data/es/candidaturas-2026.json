@@ -9,7 +9,7 @@
     "idEleicao": "20322002026",
     "uf": "ES"
   },
-  "coletadoEm": "2026-12-14T00:54:29.302Z",
+  "coletadoEm": "2026-12-15T06:38:22.914Z",
   "total": 577,
   "candidaturas": [
     {
@@ -26631,7 +26631,7 @@
         "nome": "PARTIDO LIBERAL"
       },
       "coligacao": "PL",
-      "situacaoRegistro": "Deferido em prazo recursal ou com recurso",
+      "situacaoRegistro": "Deferido",
       "situacaoCandidatura": "Consta da urna",
       "apto": true,
       "disputaReeleicao": false,
@@ -33758,9 +33758,9 @@
         "nome": "REPUBLICANOS"
       },
       "coligacao": "REPUBLICANOS",
-      "situacaoRegistro": "Indeferido em prazo recursal ou com recurso",
+      "situacaoRegistro": "Indeferido",
       "situacaoCandidatura": "Consta da urna",
-      "apto": true,
+      "apto": false,
       "disputaReeleicao": false,
       "dataNascimento": "1982-02-18",
       "genero": "MASC.",
