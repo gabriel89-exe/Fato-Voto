@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-16T04:20:51.236Z",
+  "coletadoEm": "2026-12-16T19:29:12.042Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -3036,7 +3036,7 @@
           "ano": 2023,
           "ementa": "Urgência para o PRS nº 24/2023.",
           "data": "2023-03-14",
-          "autorPrincipal": false
+          "autorPrincipal": true
         },
         {
           "id": "156224",
@@ -3046,7 +3046,7 @@
           "ano": 2023,
           "ementa": "Urgência para o PRS nº 24/2023.",
           "data": "2023-03-14",
-          "autorPrincipal": true
+          "autorPrincipal": false
         },
         {
           "id": "156391",
@@ -3500,6 +3500,16 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "177067",
+          "identificacao": "R.S 11/2026",
+          "sigla": "R.S",
+          "numero": "11",
+          "ano": 2026,
+          "ementa": "Recorre da decisão terminativa da Comissão de Assuntos Sociais sobre o Projeto de Lei nº 935, de 2026.",
+          "data": "2026-12-16",
+          "autorPrincipal": false
+        },
         {
           "id": "177044",
           "identificacao": "RQS 924/2026",
@@ -8343,11 +8353,11 @@
           "total": 11
         },
         {
-          "sigla": "PET",
-          "total": 7
+          "sigla": "R.S",
+          "total": 8
         },
         {
-          "sigla": "R.S",
+          "sigla": "PET",
           "total": 7
         },
         {
