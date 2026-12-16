@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-15T06:40:28.533Z",
+  "coletadoEm": "2026-12-16T04:20:51.236Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -3500,6 +3500,16 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "177044",
+          "identificacao": "RQS 924/2026",
+          "sigla": "RQS",
+          "numero": "924",
+          "ano": 2026,
+          "ementa": "Requer a realização de Sessão Especial destinada a homenagear o Senador Esperidião Amin.",
+          "data": "2026-12-15",
+          "autorPrincipal": false
+        },
         {
           "id": "176878",
           "identificacao": "REQ 19/2026 - CSP",
@@ -8314,7 +8324,7 @@
       "materiasPorTipo": [
         {
           "sigla": "RQS",
-          "total": 229
+          "total": 230
         },
         {
           "sigla": "REQ",
@@ -11523,6 +11533,38 @@
     }
   ],
   "votacoes": [
+    {
+      "id": "7129-1",
+      "data": "2026-12-15",
+      "materia": "PL 2720/2023",
+      "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+      "descricao": "Votação nominal da Emenda nº 8 (Substitutivo), nos termos do último parecer de Plenário, ao Projeto de Lei nº 2.720, de 2023.",
+      "resultado": "Aprovado",
+      "secreta": false,
+      "votosDoEstado": [
+        {
+          "idExterno": 5953,
+          "nome": "Fabiano Contarato",
+          "partido": "PT",
+          "registro": "Sim",
+          "voto": "Sim"
+        },
+        {
+          "idExterno": 631,
+          "nome": "Magno Malta",
+          "partido": "PL",
+          "registro": "Não",
+          "voto": "Não"
+        },
+        {
+          "idExterno": 5942,
+          "nome": "Marcos do Val",
+          "partido": "AVANTE",
+          "registro": "Não",
+          "voto": "Não"
+        }
+      ]
+    },
     {
       "id": "7126-1",
       "data": "2026-12-10",
