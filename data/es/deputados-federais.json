@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-16T19:28:58.260Z",
+  "coletadoEm": "2026-12-17T15:50:44.640Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 360278.2550000002,
@@ -2450,7 +2450,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 407533.69999999995,
-        "documentos": 1728,
+        "documentos": 1730,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2992,8 +2992,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1246,
-          "total": 1728
+          "com": 1248,
+          "total": 1730
         }
       },
       "proposicoes": {
@@ -3001,7 +3001,7 @@
           {
             "tipo": "Requerimento de Informação",
             "sigla": "RIC",
-            "total": 343
+            "total": 344
           },
           {
             "tipo": "Requerimento de Registro de Frente Parlamentar na Câmara dos Deputados",
@@ -3041,7 +3041,7 @@
           {
             "tipo": "Solicitação de Informação ao TCU",
             "sigla": "SIT",
-            "total": 141
+            "total": 142
           },
           {
             "tipo": "Requerimento para envio de Indicação pela Comissão",
@@ -3281,6 +3281,26 @@
         ],
         "recentes": [
           {
+            "id": 2667183,
+            "sigla": "SIT",
+            "tipo": "Solicitação de Informação ao TCU",
+            "numero": 72,
+            "ano": 2026,
+            "ementa": "Solicita ao Tribunal de Contas da União informações acerca dos procedimentos de arrecadação, retenção e repasse das contribuições compulsórias destinadas às entidades integrantes do Sistema S, especialmente quanto à elevação do percentual de remuneração da Receita Federal do Brasil, ao eventual tratamento diferenciado conferido ao Sebrae e aos impactos financeiros, econômicos e sociais decorrentes da medida.",
+            "apresentadaEm": "2026-12-17T11:31",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667183"
+          },
+          {
+            "id": 2667182,
+            "sigla": "RIC",
+            "tipo": "Requerimento de Informação",
+            "numero": 3309,
+            "ano": 2026,
+            "ementa": "Requer informações ao Ministro de Estado da Fazenda acerca dos fundamentos jurídicos, técnicos, econômicos e fiscais da elevação do percentual de retenção incidente sobre as contribuições destinadas às entidades integrantes do Sistema S, especialmente quanto ao tratamento jurídico-tributário conferido ao Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) e aos impactos da medida sobre a manutenção dos serviços prestados à população.",
+            "apresentadaEm": "2026-12-17T11:31",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667182"
+          },
+          {
             "id": 2665442,
             "sigla": "PEC",
             "tipo": "Proposta de Emenda à Constituição",
@@ -3359,26 +3379,6 @@
             "ementa": "Solicita informações ao Ministro de Estado da Fazenda acerca da origem dos recursos financeiros, da capacidade de pagamento e dos riscos fiscais decorrentes da contratação de R$ 538,3 milhões pela Empresa Brasileira de Correios e Telégrafos – ECT – para a aquisição de até 63.815 computadores, especialmente quanto à eventual utilização de recursos provenientes de operações de crédito garantidas pela União.",
             "apresentadaEm": "2026-12-10T14:44",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664296"
-          },
-          {
-            "id": 2662621,
-            "sigla": "SIT",
-            "tipo": "Solicitação de Informação ao TCU",
-            "numero": 63,
-            "ano": 2026,
-            "ementa": "Solicita informações ao Tribunal de Contas da União acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, especialmente quanto à inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
-            "apresentadaEm": "2026-12-07T18:05",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662621"
-          },
-          {
-            "id": 2662620,
-            "sigla": "RIC",
-            "tipo": "Requerimento de Informação",
-            "numero": 3140,
-            "ano": 2026,
-            "ementa": "Solicita informações ao Ministro de Estado da Fazenda acerca dos fundamentos técnicos, econômicos, orçamentários e fiscais da proposta de inclusão da renda agrícola das pessoas físicas na sistemática de tributação das altas rendas, integrante do novo pacote de ajuste fiscal apresentado pelo Governo Federal em 7 de dezembro de 2026, cuja estimativa de arrecadação adicional alcança R$ 25,4 bilhões até 2030.",
-            "apresentadaEm": "2026-12-07T18:05",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662620"
           }
         ]
       }
@@ -3404,7 +3404,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220529",
       "despesas": {
         "total": 313022.8100000004,
-        "documentos": 1538,
+        "documentos": 1539,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -3901,8 +3901,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1181,
-          "total": 1538
+          "com": 1182,
+          "total": 1539
         }
       },
       "proposicoes": {
@@ -4213,7 +4213,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
         "total": 571487.3499999999,
-        "documentos": 1980,
+        "documentos": 1981,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4773,8 +4773,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1386,
-          "total": 1980
+          "com": 1387,
+          "total": 1981
         }
       },
       "proposicoes": {
@@ -5623,7 +5623,7 @@
           {
             "tipo": "Projeto de Lei",
             "sigla": "PL",
-            "total": 73
+            "total": 75
           },
           {
             "tipo": "Requerimento de Redistribuição",
@@ -5646,6 +5646,11 @@
             "total": 14
           },
           {
+            "tipo": "Projeto de Lei Complementar",
+            "sigla": "PLP",
+            "total": 10
+          },
+          {
             "tipo": "Instalação de Grupo Parlamentar na Câmara dos Deputados",
             "sigla": "DOC",
             "total": 9
@@ -5653,11 +5658,6 @@
           {
             "tipo": "Requerimento de Inclusão ou Retirada de Assinatura em Proposição de Iniciativa Individual",
             "sigla": "REQ",
-            "total": 8
-          },
-          {
-            "tipo": "Projeto de Lei Complementar",
-            "sigla": "PLP",
             "total": 8
           },
           {
@@ -5803,6 +5803,46 @@
         ],
         "recentes": [
           {
+            "id": 2667176,
+            "sigla": "PLP",
+            "tipo": "Projeto de Lei Complementar",
+            "numero": 360,
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+            "apresentadaEm": "2026-12-17T11:07",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
+          },
+          {
+            "id": 2667175,
+            "sigla": "PL",
+            "tipo": "Projeto de Lei",
+            "numero": 6384,
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+            "apresentadaEm": "2026-12-17T11:07",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+          },
+          {
+            "id": 2667174,
+            "sigla": "PL",
+            "tipo": "Projeto de Lei",
+            "numero": 6383,
+            "ano": 2026,
+            "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+            "apresentadaEm": "2026-12-17T11:07",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+          },
+          {
+            "id": 2666998,
+            "sigla": "PLP",
+            "tipo": "Projeto de Lei Complementar",
+            "numero": 359,
+            "ano": 2026,
+            "ementa": "Altera o art. 493-A da Lei Complementar nº 214, de 16 de janeiro de 2025, para prever que o desenvolvimento e a gestão dos módulos, dos sistemas e dos componentes relativos à administração compartilhada do IBS e da CBS deverão objetivar a previsibilidade orçamentária, a desburocratização administrativa e a redução dos custos de conformidade tributária.",
+            "apresentadaEm": "2026-12-16T20:10",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666998"
+          },
+          {
             "id": 2666723,
             "sigla": "PL",
             "tipo": "Projeto de Lei",
@@ -5861,46 +5901,6 @@
             "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
             "apresentadaEm": "2026-11-19T12:55",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655554"
-          },
-          {
-            "id": 2655546,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Retirada de Proposição de Iniciativa Coletiva",
-            "numero": 4495,
-            "ano": 2026,
-            "ementa": "Requeiro, nos termos do Artigo 104 do Regimento Interno, a retirada de tramitação do PL 5889/2026",
-            "apresentadaEm": "2026-11-19T12:31",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655546"
-          },
-          {
-            "id": 2655538,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Urgência (Art. 155 do RICD)",
-            "numero": 4494,
-            "ano": 2026,
-            "ementa": "Requer urgência para a apreciação do PL nº 2.623 de 2023.",
-            "apresentadaEm": "2026-11-19T11:22",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655538"
-          },
-          {
-            "id": 2654838,
-            "sigla": "PL",
-            "tipo": "Projeto de Lei",
-            "numero": 5889,
-            "ano": 2026,
-            "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-            "apresentadaEm": "2026-11-17T18:44",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-          },
-          {
-            "id": 2654382,
-            "sigla": "PLP",
-            "tipo": "Projeto de Lei Complementar",
-            "numero": 307,
-            "ano": 2026,
-            "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-            "apresentadaEm": "2026-11-17T10:55",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
           }
         ]
       }
@@ -5926,7 +5926,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
         "total": 510469.7199999999,
-        "documentos": 1713,
+        "documentos": 1716,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -6468,8 +6468,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1220,
-          "total": 1713
+          "com": 1223,
+          "total": 1716
         }
       },
       "proposicoes": {
@@ -6492,7 +6492,7 @@
           {
             "tipo": "Projeto de Lei",
             "sigla": "PL",
-            "total": 42
+            "total": 44
           },
           {
             "tipo": "Sugestão de Emenda à LDO - Comissões",
@@ -6540,14 +6540,14 @@
             "total": 7
           },
           {
-            "tipo": "Requerimento de Instituição de CPI",
-            "sigla": "RCP",
+            "tipo": "Projeto de Lei Complementar",
+            "sigla": "PLP",
             "total": 7
           },
           {
-            "tipo": "Projeto de Lei Complementar",
-            "sigla": "PLP",
-            "total": 6
+            "tipo": "Requerimento de Instituição de CPI",
+            "sigla": "RCP",
+            "total": 7
           },
           {
             "tipo": "Requerimento para realização ou participação em Seminário, Visita Técnica ou outro Evento",
@@ -6652,6 +6652,36 @@
         ],
         "recentes": [
           {
+            "id": 2667176,
+            "sigla": "PLP",
+            "tipo": "Projeto de Lei Complementar",
+            "numero": 360,
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
+            "apresentadaEm": "2026-12-17T11:07",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667176"
+          },
+          {
+            "id": 2667175,
+            "sigla": "PL",
+            "tipo": "Projeto de Lei",
+            "numero": 6384,
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
+            "apresentadaEm": "2026-12-17T11:07",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667175"
+          },
+          {
+            "id": 2667174,
+            "sigla": "PL",
+            "tipo": "Projeto de Lei",
+            "numero": 6383,
+            "ano": 2026,
+            "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+            "apresentadaEm": "2026-12-17T11:07",
+            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667174"
+          },
+          {
             "id": 2666537,
             "sigla": "PL",
             "tipo": "Projeto de Lei",
@@ -6720,36 +6750,6 @@
             "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
             "apresentadaEm": "2026-11-19T12:55",
             "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655554"
-          },
-          {
-            "id": 2655546,
-            "sigla": "REQ",
-            "tipo": "Requerimento de Retirada de Proposição de Iniciativa Coletiva",
-            "numero": 4495,
-            "ano": 2026,
-            "ementa": "Requeiro, nos termos do Artigo 104 do Regimento Interno, a retirada de tramitação do PL 5889/2026",
-            "apresentadaEm": "2026-11-19T12:31",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655546"
-          },
-          {
-            "id": 2654838,
-            "sigla": "PL",
-            "tipo": "Projeto de Lei",
-            "numero": 5889,
-            "ano": 2026,
-            "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
-            "apresentadaEm": "2026-11-17T18:44",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-          },
-          {
-            "id": 2654382,
-            "sigla": "PLP",
-            "tipo": "Projeto de Lei Complementar",
-            "numero": 307,
-            "ano": 2026,
-            "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
-            "apresentadaEm": "2026-11-17T10:55",
-            "paginaOficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
           }
         ]
       }
@@ -6776,7 +6776,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 304491.7000000001,
-        "documentos": 1330,
+        "documentos": 1333,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7218,8 +7218,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1003,
-          "total": 1330
+          "com": 1006,
+          "total": 1333
         }
       },
       "proposicoes": {
