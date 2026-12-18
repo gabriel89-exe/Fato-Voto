@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-17T15:50:52.109Z",
+  "coletadoEm": "2026-12-18T15:47:47.564Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -3500,6 +3500,16 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "177171",
+          "identificacao": "R.S 13/2026",
+          "sigla": "R.S",
+          "numero": "13",
+          "ano": 2026,
+          "ementa": "Recorre da decisão terminativa da Comissão de Assuntos Sociais sobre o Projeto de Lei nº 4.501, de 2020.",
+          "data": "2026-12-18",
+          "autorPrincipal": true
+        },
         {
           "id": "177067",
           "identificacao": "R.S 11/2026",
@@ -8364,7 +8374,7 @@
         },
         {
           "sigla": "R.S",
-          "total": 9
+          "total": 10
         },
         {
           "sigla": "PET",
@@ -15205,7 +15215,7 @@
       "id": "7003-7",
       "data": "2025-08-20",
       "materia": "MSF 43/2025",
-      "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea \"f\", da Constituição Federal, combinado com o §1º do art. 53 da Lei nº 10.233, de 5 de junho de 2001, o nome do Senhor FREDERICO CARVALHO DIAS, para exercer o cargo de Diretor-Geral da Agência Nacional de Transportes Aquaviários – Antaq, na vaga decorrente do término do mandato de Eduardo Nery Machado Filho.",
+      "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea “f”, da Constituição Federal, combinado com o §1º do art. 53 da Lei nº 10.233, de 5 de junho de 2001, o nome do Senhor FREDERICO CARVALHO DIAS, para exercer o cargo de Diretor-Geral da Agência Nacional de Transportes Aquaviários – Antaq, na vaga decorrente do término do mandato de Eduardo Nery Machado Filho.",
       "descricao": "Votação nominal da Mensagem nº 43, de 2025 - Frederico Carvalho Dias (Antaq).",
       "resultado": "Aprovado",
       "secreta": true,

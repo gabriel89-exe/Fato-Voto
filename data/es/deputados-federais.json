@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-17T15:50:44.640Z",
+  "coletadoEm": "2026-12-18T15:47:39.402Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 360278.2550000002,
@@ -36,7 +36,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
         "total": 264235.1799999997,
-        "documentos": 1148,
+        "documentos": 1149,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -578,8 +578,8 @@
           }
         ],
         "comprovantes": {
-          "com": 748,
-          "total": 1148
+          "com": 749,
+          "total": 1149
         }
       },
       "proposicoes": {
@@ -2450,7 +2450,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
         "total": 407533.69999999995,
-        "documentos": 1730,
+        "documentos": 1733,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2992,8 +2992,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1248,
-          "total": 1730
+          "com": 1251,
+          "total": 1733
         }
       },
       "proposicoes": {
@@ -4213,7 +4213,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
         "total": 571487.3499999999,
-        "documentos": 1981,
+        "documentos": 1984,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -4773,8 +4773,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1387,
-          "total": 1981
+          "com": 1390,
+          "total": 1984
         }
       },
       "proposicoes": {
@@ -5075,7 +5075,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
         "total": 244641.05999999997,
-        "documentos": 2553,
+        "documentos": 2555,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5599,8 +5599,8 @@
           }
         ],
         "comprovantes": {
-          "com": 2271,
-          "total": 2553
+          "com": 2273,
+          "total": 2555
         }
       },
       "proposicoes": {
