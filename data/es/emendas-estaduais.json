@@ -11,11 +11,11 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-21T19:08:52.361Z",
+  "coletadoEm": "2026-12-22T16:59:36.725Z",
   "recorte": "Emendas ao Orçamento do Espírito Santo cujo autor individual é deputado estadual da legislatura atual da ALES (2023–2027) e candidato em 2026. A LOA de um ano é emendada no ano anterior: a de 2023 foi emendada pela legislatura anterior, e só aparece para quem já era deputado. Emenda de bancada e de comissão não tem autor individual e não entra. O casamento com a candidatura é por nome, com desistência em qualquer ambiguidade — os nomes que não casaram estão listados no dado.",
   "conferencia": {
     "aprovada": true,
-    "conferidoEm": "2026-12-21T19:08:52.322Z",
+    "conferidoEm": "2026-12-22T16:59:36.672Z",
     "provas": [
       "cada arquivo é baixado duas vezes, e os dois downloads têm de ser idênticos",
       "o valor previsto da emenda repete igual em todas as linhas dela",
@@ -3200,7 +3200,7 @@
           {
             "ano": 2026,
             "quantidade": 55,
-            "empenhado": 840712.8,
+            "empenhado": 840712.7999999999,
             "pago": 789211.47
           }
         ],
@@ -3601,9 +3601,9 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 8700000,
-          "empenhado": 9643764.559999999,
-          "liquidado": 9283797.79,
-          "pago": 9243798.739999998,
+          "empenhado": 9643764.56,
+          "liquidado": 9283797.790000001,
+          "pago": 9243798.74,
           "restosAPagar": 333375.05
         },
         "porAno": [
@@ -3958,8 +3958,8 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 151,
-            "empenhado": 9643764.559999999,
-            "pago": 9243798.739999998
+            "empenhado": 9643764.56,
+            "pago": 9243798.74
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -5434,8 +5434,8 @@
           {
             "nome": "DESPORTO E LAZER",
             "quantidade": 30,
-            "empenhado": 2792608.53,
-            "pago": 2604501.65
+            "empenhado": 2792608.5300000003,
+            "pago": 2604501.6500000004
           },
           {
             "nome": "SAÚDE",
@@ -6005,7 +6005,7 @@
             "ano": 2026,
             "quantidade": 90,
             "empenhado": 2495973.7100000004,
-            "pago": 2231571.15
+            "pago": 2231571.1500000004
           }
         ],
         "porFuncao": [
@@ -7800,8 +7800,8 @@
           {
             "ano": 2026,
             "quantidade": 71,
-            "empenhado": 1505831.0099999998,
-            "pago": 1465813.1599999997
+            "empenhado": 1505831.0100000002,
+            "pago": 1465813.16
           }
         ],
         "porFuncao": [
@@ -8577,7 +8577,7 @@
           "previsto": 193094300,
           "empenhado": 73673965.9,
           "liquidado": 71802564.61,
-          "pago": 70953564.61,
+          "pago": 70953564.61000001,
           "restosAPagar": 1471025.8900000001
         },
         "porAno": [
@@ -8597,7 +8597,7 @@
             "ano": 2026,
             "quantidade": 188,
             "empenhado": 67837952.71000001,
-            "pago": 66589714.35999999
+            "pago": 66589714.36
           }
         ],
         "porFuncao": [
@@ -8616,8 +8616,8 @@
           {
             "nome": "DESPORTO E LAZER",
             "quantidade": 52,
-            "empenhado": 12822683.549999999,
-            "pago": 12539393.79
+            "empenhado": 12822683.55,
+            "pago": 12539393.790000001
           },
           {
             "nome": "AGRICULTURA",
@@ -8640,8 +8640,8 @@
           {
             "nome": "ASSISTÊNCIA SOCIAL",
             "quantidade": 32,
-            "empenhado": 1227888.99,
-            "pago": 1227888.99
+            "empenhado": 1227888.9900000002,
+            "pago": 1227888.9900000002
           },
           {
             "nome": "GESTÃO AMBIENTAL",
@@ -8963,7 +8963,7 @@
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 265,
             "empenhado": 73673965.9,
-            "pago": 70953564.61
+            "pago": 70953564.61000001
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -9344,8 +9344,8 @@
           {
             "ano": 2026,
             "quantidade": 102,
-            "empenhado": 1878172.64,
-            "pago": 1805806.3899999997
+            "empenhado": 1878172.6400000001,
+            "pago": 1805806.39
           }
         ],
         "porFuncao": [
@@ -9914,7 +9914,7 @@
         "totais": {
           "previsto": 7200000,
           "empenhado": 4712083.620000001,
-          "liquidado": 4497489.420000001,
+          "liquidado": 4497489.42,
           "pago": 4092827.3900000006,
           "restosAPagar": 604256.08
         },
@@ -10605,7 +10605,7 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 3000000,
-          "empenhado": 1468091.7000000002,
+          "empenhado": 1468091.7,
           "liquidado": 1373173.41,
           "pago": 1343173.41,
           "restosAPagar": 0
@@ -10614,7 +10614,7 @@
           {
             "ano": 2026,
             "quantidade": 80,
-            "empenhado": 1468091.7000000002,
+            "empenhado": 1468091.7,
             "pago": 1343173.41
           }
         ],
@@ -10848,7 +10848,7 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 80,
-            "empenhado": 1468091.7000000002,
+            "empenhado": 1468091.7,
             "pago": 1343173.41
           }
         ],
@@ -11838,7 +11838,7 @@
           {
             "ano": 2026,
             "quantidade": 22,
-            "empenhado": 1251783.1300000001,
+            "empenhado": 1251783.13,
             "pago": 1250493.14
           }
         ],

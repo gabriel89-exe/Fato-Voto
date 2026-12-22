@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-20T15:17:02.142Z",
+  "coletadoEm": "2026-12-22T16:48:28.742Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -3500,6 +3500,16 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "177191",
+          "identificacao": "PDL 1372/2026",
+          "sigla": "PDL",
+          "numero": "1372",
+          "ano": 2026,
+          "ementa": "Susta a decisão da Diretoria Colegiada da Agência Nacional de Vigilância Sanitária (Anvisa), de 16 de dezembro de 2026, que suspende cautelarmente a importação de insumos farmacêuticos ativos agonistas e coagonistas dos receptores GLP-1/GIP destinados à manipulação magistral.",
+          "data": "2026-12-21",
+          "autorPrincipal": false
+        },
         {
           "id": "177171",
           "identificacao": "R.S 13/2026",
@@ -8370,7 +8380,7 @@
         },
         {
           "sigla": "PDL",
-          "total": 11
+          "total": 12
         },
         {
           "sigla": "R.S",
@@ -8422,6 +8432,16 @@
         "fim": "2027-01-31"
       },
       "materias": [
+        {
+          "id": "177191",
+          "identificacao": "PDL 1372/2026",
+          "sigla": "PDL",
+          "numero": "1372",
+          "ano": 2026,
+          "ementa": "Susta a decisão da Diretoria Colegiada da Agência Nacional de Vigilância Sanitária (Anvisa), de 16 de dezembro de 2026, que suspende cautelarmente a importação de insumos farmacêuticos ativos agonistas e coagonistas dos receptores GLP-1/GIP destinados à manipulação magistral.",
+          "data": "2026-12-21",
+          "autorPrincipal": false
+        },
         {
           "id": "176489",
           "identificacao": "PEC 24/2026",
@@ -11539,6 +11559,10 @@
           "total": 4
         },
         {
+          "sigla": "PDL",
+          "total": 3
+        },
+        {
           "sigla": "INS",
           "total": 3
         },
@@ -11548,10 +11572,6 @@
         },
         {
           "sigla": "PRN",
-          "total": 2
-        },
-        {
-          "sigla": "PDL",
           "total": 2
         },
         {
