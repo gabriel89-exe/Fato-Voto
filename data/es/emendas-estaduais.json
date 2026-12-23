@@ -11,11 +11,11 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-22T16:59:36.725Z",
+  "coletadoEm": "2026-12-23T16:51:10.175Z",
   "recorte": "Emendas ao Orçamento do Espírito Santo cujo autor individual é deputado estadual da legislatura atual da ALES (2023–2027) e candidato em 2026. A LOA de um ano é emendada no ano anterior: a de 2023 foi emendada pela legislatura anterior, e só aparece para quem já era deputado. Emenda de bancada e de comissão não tem autor individual e não entra. O casamento com a candidatura é por nome, com desistência em qualquer ambiguidade — os nomes que não casaram estão listados no dado.",
   "conferencia": {
     "aprovada": true,
-    "conferidoEm": "2026-12-22T16:59:36.672Z",
+    "conferidoEm": "2026-12-23T16:51:10.132Z",
     "provas": [
       "cada arquivo é baixado duas vezes, e os dois downloads têm de ser idênticos",
       "o valor previsto da emenda repete igual em todas as linhas dela",
@@ -43,7 +43,7 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 8700000,
-          "empenhado": 8159717.109999999,
+          "empenhado": 8228167.649999999,
           "liquidado": 7563294.31,
           "pago": 7067413.55,
           "restosAPagar": 985880.76
@@ -70,7 +70,7 @@
           {
             "ano": 2026,
             "quantidade": 49,
-            "empenhado": 1948932.98,
+            "empenhado": 2017383.52,
             "pago": 1879080.1800000002
           }
         ],
@@ -101,8 +101,8 @@
           },
           {
             "nome": "DESPORTO E LAZER",
-            "quantidade": 4,
-            "empenhado": 499176.15,
+            "quantidade": 5,
+            "empenhado": 567626.69,
             "pago": 499176.15
           },
           {
@@ -125,7 +125,7 @@
           },
           {
             "nome": "Não informada",
-            "quantidade": 34,
+            "quantidade": 33,
             "empenhado": 0,
             "pago": 0
           }
@@ -210,6 +210,12 @@
             "pago": 149650
           },
           {
+            "nome": "Vila Pavão",
+            "quantidade": 2,
+            "empenhado": 138159.09,
+            "pago": 69708.55
+          },
+          {
             "nome": "São Roque do Canaã",
             "quantidade": 2,
             "empenhado": 107000,
@@ -238,12 +244,6 @@
             "quantidade": 4,
             "empenhado": 75000,
             "pago": 75000
-          },
-          {
-            "nome": "Vila Pavão",
-            "quantidade": 2,
-            "empenhado": 69708.55,
-            "pago": 69708.55
           },
           {
             "nome": "Cariacica",
@@ -316,7 +316,7 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 148,
-            "empenhado": 8159717.109999999,
+            "empenhado": 8228167.649999999,
             "pago": 7067413.55
           }
         ],
@@ -1235,7 +1235,7 @@
             "ano": 2026,
             "quantidade": 65,
             "empenhado": 1428516.53,
-            "pago": 1369066.29
+            "pago": 1369066.2899999998
           }
         ],
         "porFuncao": [
@@ -2425,8 +2425,8 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 7100000,
-          "empenhado": 5417953.67,
-          "liquidado": 4828363.319999999,
+          "empenhado": 5617953.67,
+          "liquidado": 5028363.32,
           "pago": 4703693.319999999,
           "restosAPagar": 672108.4199999999
         },
@@ -2446,7 +2446,7 @@
           {
             "ano": 2026,
             "quantidade": 78,
-            "empenhado": 1654945,
+            "empenhado": 1854945,
             "pago": 1654925.65
           }
         ],
@@ -2464,16 +2464,16 @@
             "pago": 719800.92
           },
           {
+            "nome": "DIREITOS DA CIDADANIA",
+            "quantidade": 19,
+            "empenhado": 865000,
+            "pago": 340000
+          },
+          {
             "nome": "EDUCAÇÃO",
             "quantidade": 31,
             "empenhado": 743822.3400000001,
             "pago": 679152.3400000001
-          },
-          {
-            "nome": "DIREITOS DA CIDADANIA",
-            "quantidade": 17,
-            "empenhado": 665000,
-            "pago": 340000
           },
           {
             "nome": "CULTURA",
@@ -2519,7 +2519,7 @@
           },
           {
             "nome": "Não informada",
-            "quantidade": 51,
+            "quantidade": 49,
             "empenhado": 0,
             "pago": 0
           }
@@ -2528,7 +2528,7 @@
           {
             "nome": "Vitória",
             "quantidade": 85,
-            "empenhado": 2555432.17,
+            "empenhado": 2755432.17,
             "pago": 2369761.17
           },
           {
@@ -2746,7 +2746,7 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 186,
-            "empenhado": 5417953.67,
+            "empenhado": 5617953.67,
             "pago": 4703693.319999999
           }
         ],
@@ -2784,6 +2784,17 @@
             "previsto": 150000,
             "empenhado": 150000,
             "pago": 150000
+          },
+          {
+            "numero": "2026 / E0811",
+            "ano": 2026,
+            "tipo": "Individual com finalidade definida não impositiva",
+            "localidade": "Vitória",
+            "funcao": "DIREITOS DA CIDADANIA",
+            "objeto": "APOIO FINANCEIRO AO INSTITUTO RAíZES PARA PROMOVER PROJETO VOLTADO AO DEBATE RACIAL E à IDENTIDADE QUILOMBOLA - INSTITUTO RAIZES (33.253.187/0001-94)",
+            "previsto": 150000,
+            "empenhado": 150000,
+            "pago": 0
           },
           {
             "numero": "2025 / E0781",
@@ -2850,17 +2861,6 @@
             "previsto": 40000,
             "empenhado": 80000,
             "pago": 80000
-          },
-          {
-            "numero": "2025 / E0867",
-            "ano": 2025,
-            "tipo": "Individual com finalidade definida não impositiva",
-            "localidade": "Linhares",
-            "funcao": "AGRICULTURA",
-            "objeto": "APOIO FINANCEIRO DE INVESTIMENTO PARA PROMOÇÃO DE AÇÕES LIGADAS A TECNOLOGIAS ALTERNATIVAS E SUSTENTÁVEIS PARA AS FAMÍLIAS DE AGRICULTORES - ASSOCIAÇÃO DE DESENVOLVIMENTO AGRÍCOLA INTERESTADUAL (92.413.350/0001-06).",
-            "previsto": 40000,
-            "empenhado": 79997.32,
-            "pago": 79997.32
           }
         ]
       }
@@ -2878,8 +2878,8 @@
         "totais": {
           "previsto": 8700000,
           "empenhado": 4755520.71,
-          "liquidado": 4575120.45,
-          "pago": 4545120.45,
+          "liquidado": 4625120.45,
+          "pago": 4595120.45,
           "restosAPagar": 136643.57
         },
         "porAno": [
@@ -2905,7 +2905,7 @@
             "ano": 2026,
             "quantidade": 28,
             "empenhado": 2189929.37,
-            "pago": 2116224.25
+            "pago": 2166224.25
           }
         ],
         "porFuncao": [
@@ -2919,7 +2919,7 @@
             "nome": "COMÉRCIO E SERVIÇOS",
             "quantidade": 7,
             "empenhado": 580000,
-            "pago": 530000
+            "pago": 580000
           },
           {
             "nome": "SAÚDE",
@@ -2993,7 +2993,7 @@
             "nome": "Piúma",
             "quantidade": 1,
             "empenhado": 50000,
-            "pago": 0
+            "pago": 50000
           },
           {
             "nome": "Alfredo Chaves",
@@ -3049,7 +3049,7 @@
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 105,
             "empenhado": 4755520.71,
-            "pago": 4545120.45
+            "pago": 4595120.45
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -3200,7 +3200,7 @@
           {
             "ano": 2026,
             "quantidade": 55,
-            "empenhado": 840712.7999999999,
+            "empenhado": 840712.8,
             "pago": 789211.47
           }
         ],
@@ -3601,9 +3601,9 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 8700000,
-          "empenhado": 9643764.56,
-          "liquidado": 9283797.790000001,
-          "pago": 9243798.74,
+          "empenhado": 9643764.559999999,
+          "liquidado": 9283797.79,
+          "pago": 9243798.739999998,
           "restosAPagar": 333375.05
         },
         "porAno": [
@@ -3628,8 +3628,8 @@
           {
             "ano": 2026,
             "quantidade": 48,
-            "empenhado": 2814065.0300000003,
-            "pago": 2747474.2600000002
+            "empenhado": 2814065.03,
+            "pago": 2747474.26
           }
         ],
         "porFuncao": [
@@ -3958,8 +3958,8 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 151,
-            "empenhado": 9643764.56,
-            "pago": 9243798.74
+            "empenhado": 9643764.559999999,
+            "pago": 9243798.739999998
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -4322,8 +4322,8 @@
           {
             "ano": 2026,
             "quantidade": 92,
-            "empenhado": 1861246.3900000001,
-            "pago": 1825019.4000000001
+            "empenhado": 1861246.3899999997,
+            "pago": 1825019.3999999997
           }
         ],
         "porFuncao": [
@@ -4331,7 +4331,7 @@
             "nome": "SAÚDE",
             "quantidade": 20,
             "empenhado": 2739604.3000000003,
-            "pago": 2339604.3000000003
+            "pago": 2339604.3
           },
           {
             "nome": "ASSISTÊNCIA SOCIAL",
@@ -5050,8 +5050,8 @@
         "totais": {
           "previsto": 6870000,
           "empenhado": 5808959.760000001,
-          "liquidado": 5569664.99,
-          "pago": 5539664.99,
+          "liquidado": 5569664.990000001,
+          "pago": 5539664.990000001,
           "restosAPagar": 171939
         },
         "porAno": [
@@ -5269,7 +5269,7 @@
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 77,
             "empenhado": 5808959.760000001,
-            "pago": 5539664.99
+            "pago": 5539664.990000001
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -5400,7 +5400,7 @@
         "totais": {
           "previsto": 8700000,
           "empenhado": 6317874.04,
-          "liquidado": 5359694.36,
+          "liquidado": 5432194.36,
           "pago": 5239694.36,
           "restosAPagar": 846494.95
         },
@@ -5434,8 +5434,8 @@
           {
             "nome": "DESPORTO E LAZER",
             "quantidade": 30,
-            "empenhado": 2792608.5300000003,
-            "pago": 2604501.6500000004
+            "empenhado": 2792608.53,
+            "pago": 2604501.65
           },
           {
             "nome": "SAÚDE",
@@ -5977,9 +5977,9 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 8685000,
-          "empenhado": 8972805.78,
-          "liquidado": 8147006.94,
-          "pago": 8087402.800000001,
+          "empenhado": 8987805.78,
+          "liquidado": 8122006.94,
+          "pago": 8062402.800000001,
           "restosAPagar": 584428.06
         },
         "porAno": [
@@ -6004,22 +6004,22 @@
           {
             "ano": 2026,
             "quantidade": 90,
-            "empenhado": 2495973.7100000004,
-            "pago": 2231571.1500000004
+            "empenhado": 2510973.71,
+            "pago": 2206571.15
           }
         ],
         "porFuncao": [
+          {
+            "nome": "COMÉRCIO E SERVIÇOS",
+            "quantidade": 26,
+            "empenhado": 2878500,
+            "pago": 2878500
+          },
           {
             "nome": "AGRICULTURA",
             "quantidade": 42,
             "empenhado": 2877526.99,
             "pago": 2197783.99
-          },
-          {
-            "nome": "COMÉRCIO E SERVIÇOS",
-            "quantidade": 25,
-            "empenhado": 2863500,
-            "pago": 2863500
           },
           {
             "nome": "DESPORTO E LAZER",
@@ -6036,7 +6036,7 @@
           {
             "nome": "ASSISTÊNCIA SOCIAL",
             "quantidade": 38,
-            "empenhado": 593246.95,
+            "empenhado": 593246.9500000001,
             "pago": 559976.37
           },
           {
@@ -6049,7 +6049,7 @@
             "nome": "CULTURA",
             "quantidade": 5,
             "empenhado": 199960.1,
-            "pago": 169960.1
+            "pago": 129960.1
           },
           {
             "nome": "EDUCAÇÃO",
@@ -6071,7 +6071,7 @@
           },
           {
             "nome": "Não informada",
-            "quantidade": 57,
+            "quantidade": 56,
             "empenhado": 0,
             "pago": 0
           }
@@ -6174,6 +6174,12 @@
             "pago": 79651
           },
           {
+            "nome": "Santa Teresa",
+            "quantidade": 4,
+            "empenhado": 131170,
+            "pago": 126470
+          },
+          {
             "nome": "Apiacá",
             "quantidade": 7,
             "empenhado": 130630,
@@ -6184,12 +6190,6 @@
             "quantidade": 3,
             "empenhado": 125402,
             "pago": 112624
-          },
-          {
-            "nome": "Santa Teresa",
-            "quantidade": 4,
-            "empenhado": 116170,
-            "pago": 111470
           },
           {
             "nome": "Montanha",
@@ -6261,7 +6261,7 @@
             "nome": "Guarapari",
             "quantidade": 4,
             "empenhado": 70000,
-            "pago": 70000
+            "pago": 30000
           },
           {
             "nome": "Vila Valério",
@@ -6454,8 +6454,8 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 266,
-            "empenhado": 8972805.78,
-            "pago": 8087402.800000001
+            "empenhado": 8987805.78,
+            "pago": 8062402.800000001
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -6966,8 +6966,8 @@
         "totais": {
           "previsto": 8700000,
           "empenhado": 9967816.23,
-          "liquidado": 9136756.759999998,
-          "pago": 9070978.689999998,
+          "liquidado": 9219756.759999998,
+          "pago": 9091768.689999998,
           "restosAPagar": 614440.0700000001
         },
         "porAno": [
@@ -6993,7 +6993,7 @@
             "ano": 2026,
             "quantidade": 50,
             "empenhado": 2381785,
-            "pago": 2155186.4800000004
+            "pago": 2175976.48
           }
         ],
         "porFuncao": [
@@ -7001,7 +7001,7 @@
             "nome": "AGRICULTURA",
             "quantidade": 68,
             "empenhado": 6089318.66,
-            "pago": 5287596.66
+            "pago": 5308386.66
           },
           {
             "nome": "DESPORTO E LAZER",
@@ -7159,7 +7159,7 @@
             "nome": "São Mateus",
             "quantidade": 2,
             "empenhado": 96160,
-            "pago": 75370
+            "pago": 96160
           },
           {
             "nome": "Irupi",
@@ -7257,7 +7257,7 @@
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 177,
             "empenhado": 9967816.23,
-            "pago": 9070978.689999998
+            "pago": 9091768.689999998
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -7800,7 +7800,7 @@
           {
             "ano": 2026,
             "quantidade": 71,
-            "empenhado": 1505831.0100000002,
+            "empenhado": 1505831.01,
             "pago": 1465813.16
           }
         ],
@@ -8576,8 +8576,8 @@
         "totais": {
           "previsto": 193094300,
           "empenhado": 73673965.9,
-          "liquidado": 71802564.61,
-          "pago": 70953564.61000001,
+          "liquidado": 71862564.61,
+          "pago": 71069564.61,
           "restosAPagar": 1471025.8900000001
         },
         "porAno": [
@@ -8597,7 +8597,7 @@
             "ano": 2026,
             "quantidade": 188,
             "empenhado": 67837952.71000001,
-            "pago": 66589714.36
+            "pago": 66705714.36
           }
         ],
         "porFuncao": [
@@ -8611,19 +8611,19 @@
             "nome": "COMÉRCIO E SERVIÇOS",
             "quantidade": 34,
             "empenhado": 18035000,
-            "pago": 17975000
+            "pago": 18035000
           },
           {
             "nome": "DESPORTO E LAZER",
             "quantidade": 52,
-            "empenhado": 12822683.55,
-            "pago": 12539393.790000001
+            "empenhado": 12822683.549999999,
+            "pago": 12539393.79
           },
           {
             "nome": "AGRICULTURA",
             "quantidade": 56,
             "empenhado": 5835268,
-            "pago": 4196242.109999999
+            "pago": 4252242.109999999
           },
           {
             "nome": "CULTURA",
@@ -8640,8 +8640,8 @@
           {
             "nome": "ASSISTÊNCIA SOCIAL",
             "quantidade": 32,
-            "empenhado": 1227888.9900000002,
-            "pago": 1227888.9900000002
+            "empenhado": 1227888.99,
+            "pago": 1227888.99
           },
           {
             "nome": "GESTÃO AMBIENTAL",
@@ -8697,7 +8697,7 @@
             "nome": "Barra de São Francisco",
             "quantidade": 26,
             "empenhado": 2135768,
-            "pago": 1701855
+            "pago": 1757855
           },
           {
             "nome": "Ecoporanga",
@@ -8721,7 +8721,7 @@
             "nome": "Serra",
             "quantidade": 9,
             "empenhado": 1129812,
-            "pago": 1069572
+            "pago": 1129572
           },
           {
             "nome": "Colatina",
@@ -8963,7 +8963,7 @@
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 265,
             "empenhado": 73673965.9,
-            "pago": 70953564.61000001
+            "pago": 71069564.61
           }
         ],
         "criterioDaLista": "as 10 de maior valor empenhado",
@@ -9318,7 +9318,7 @@
         "totais": {
           "previsto": 8656950,
           "empenhado": 7262185.009999999,
-          "liquidado": 6424528.590000001,
+          "liquidado": 6439488.590000001,
           "pago": 6275805.590000001,
           "restosAPagar": 873713
         },
@@ -9345,7 +9345,7 @@
             "ano": 2026,
             "quantidade": 102,
             "empenhado": 1878172.6400000001,
-            "pago": 1805806.39
+            "pago": 1805806.3899999997
           }
         ],
         "porFuncao": [
@@ -9913,8 +9913,8 @@
         "valoresPublicados": true,
         "totais": {
           "previsto": 7200000,
-          "empenhado": 4712083.620000001,
-          "liquidado": 4497489.42,
+          "empenhado": 4757083.62,
+          "liquidado": 4497489.420000001,
           "pago": 4092827.3900000006,
           "restosAPagar": 604256.08
         },
@@ -9934,15 +9934,15 @@
           {
             "ano": 2026,
             "quantidade": 153,
-            "empenhado": 881550.09,
+            "empenhado": 926550.09,
             "pago": 881550.0299999999
           }
         ],
         "porFuncao": [
           {
             "nome": "ASSISTÊNCIA SOCIAL",
-            "quantidade": 170,
-            "empenhado": 3153120.75,
+            "quantidade": 173,
+            "empenhado": 3198120.75,
             "pago": 2623740.6799999997
           },
           {
@@ -9989,7 +9989,7 @@
           },
           {
             "nome": "Não informada",
-            "quantidade": 140,
+            "quantidade": 137,
             "empenhado": 0,
             "pago": 0
           }
@@ -10004,7 +10004,7 @@
           {
             "nome": "Vitória",
             "quantidade": 19,
-            "empenhado": 260716.03,
+            "empenhado": 275716.03,
             "pago": 215900
           },
           {
@@ -10104,6 +10104,12 @@
             "pago": 50000
           },
           {
+            "nome": "São Mateus",
+            "quantidade": 5,
+            "empenhado": 65000,
+            "pago": 50000
+          },
+          {
             "nome": "Cariacica",
             "quantidade": 6,
             "empenhado": 64997.88,
@@ -10126,6 +10132,12 @@
             "quantidade": 6,
             "empenhado": 60000,
             "pago": 44999.91
+          },
+          {
+            "nome": "Alfredo Chaves",
+            "quantidade": 4,
+            "empenhado": 59999.96,
+            "pago": 44999.96
           },
           {
             "nome": "Itaguaçu",
@@ -10164,12 +10176,6 @@
             "pago": 50000
           },
           {
-            "nome": "São Mateus",
-            "quantidade": 5,
-            "empenhado": 50000,
-            "pago": 50000
-          },
-          {
             "nome": "Rio Bananal",
             "quantidade": 4,
             "empenhado": 49996.69,
@@ -10186,12 +10192,6 @@
             "quantidade": 5,
             "empenhado": 45000,
             "pago": 35000
-          },
-          {
-            "nome": "Alfredo Chaves",
-            "quantidade": 4,
-            "empenhado": 44999.96,
-            "pago": 44999.96
           },
           {
             "nome": "Ecoporanga",
@@ -10474,7 +10474,7 @@
           {
             "nome": "Individual com finalidade definida não impositiva",
             "quantidade": 350,
-            "empenhado": 4712083.620000001,
+            "empenhado": 4757083.62,
             "pago": 4092827.3900000006
           }
         ],
@@ -10672,7 +10672,7 @@
           {
             "nome": "Pinheiros",
             "quantidade": 17,
-            "empenhado": 194117.98,
+            "empenhado": 194117.97999999998,
             "pago": 154117.97999999998
           },
           {
@@ -11838,7 +11838,7 @@
           {
             "ano": 2026,
             "quantidade": 22,
-            "empenhado": 1251783.13,
+            "empenhado": 1251783.1300000001,
             "pago": 1250493.14
           }
         ],

@@ -11,7 +11,7 @@
     2025,
     2026
   ],
-  "coletadoEm": "2026-12-22T16:48:28.742Z",
+  "coletadoEm": "2026-12-23T16:39:56.990Z",
   "senadores": [
     {
       "id": "senado-5953",
@@ -28,6 +28,16 @@
         "fim": "2027-01-31"
       },
       "materias": [
+        {
+          "id": "177254",
+          "identificacao": "PEC 29/2026",
+          "sigla": "PEC",
+          "numero": "29",
+          "ano": 2026,
+          "ementa": "Inclui a proteção e a inclusão dos idosos entre os direitos sociais previstos no art. 6º da Constituição Federal.",
+          "data": "2026-12-22",
+          "autorPrincipal": false
+        },
         {
           "id": "176900",
           "identificacao": "PEC 27/2026",
@@ -3464,7 +3474,7 @@
         },
         {
           "sigla": "PEC",
-          "total": 28
+          "total": 29
         },
         {
           "sigla": "R.S",
@@ -3500,6 +3510,26 @@
         "fim": "2031-01-31"
       },
       "materias": [
+        {
+          "id": "177255",
+          "identificacao": "R.S 14/2026",
+          "sigla": "R.S",
+          "numero": "14",
+          "ano": 2026,
+          "ementa": "Recorre da decisão terminativa da Comissão de Direitos Humanos e Legislação Participativa sobre o Projeto de Lei nº 1.985, de 2026.",
+          "data": "2026-12-23",
+          "autorPrincipal": true
+        },
+        {
+          "id": "177254",
+          "identificacao": "PEC 29/2026",
+          "sigla": "PEC",
+          "numero": "29",
+          "ano": 2026,
+          "ementa": "Inclui a proteção e a inclusão dos idosos entre os direitos sociais previstos no art. 6º da Constituição Federal.",
+          "data": "2026-12-22",
+          "autorPrincipal": false
+        },
         {
           "id": "177191",
           "identificacao": "PDL 1372/2026",
@@ -8372,7 +8402,7 @@
         },
         {
           "sigla": "PEC",
-          "total": 66
+          "total": 67
         },
         {
           "sigla": "PL",
@@ -8384,7 +8414,7 @@
         },
         {
           "sigla": "R.S",
-          "total": 10
+          "total": 11
         },
         {
           "sigla": "PET",
