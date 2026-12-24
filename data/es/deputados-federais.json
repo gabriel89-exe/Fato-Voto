@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-23T16:39:49.602Z",
+  "coletadoEm": "2026-12-24T16:31:34.610Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 361648.4850000002,
@@ -1645,7 +1645,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220528",
       "despesas": {
         "total": 457346.47000000003,
-        "documentos": 1117,
+        "documentos": 1118,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2009,8 +2009,8 @@
           }
         ],
         "glosas": {
-          "quantidade": 86,
-          "valor": 16946.52000000001,
+          "quantidade": 87,
+          "valor": 17218.64000000001,
           "exemplos": [
             {
               "id": "7859304",
@@ -2187,8 +2187,8 @@
           }
         ],
         "comprovantes": {
-          "com": 450,
-          "total": 1117
+          "com": 451,
+          "total": 1118
         }
       },
       "proposicoes": {
@@ -5926,7 +5926,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
         "total": 513127.6899999999,
-        "documentos": 1730,
+        "documentos": 1732,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -6468,8 +6468,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1235,
-          "total": 1730
+          "com": 1237,
+          "total": 1732
         }
       },
       "proposicoes": {
