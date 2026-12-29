@@ -6,7 +6,7 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-28T20:03:06.752Z",
+  "coletadoEm": "2026-12-29T17:17:24.682Z",
   "referencia": {
     "bancada": 10,
     "medianaDespesas": 361648.4850000002,
@@ -36,7 +36,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
         "total": 264235.1799999997,
-        "documentos": 1152,
+        "documentos": 1153,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -578,8 +578,8 @@
           }
         ],
         "comprovantes": {
-          "com": 749,
-          "total": 1152
+          "com": 750,
+          "total": 1153
         }
       },
       "proposicoes": {
@@ -870,7 +870,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
         "total": 539531.8399999999,
-        "documentos": 1574,
+        "documentos": 1575,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1392,8 +1392,8 @@
           }
         ],
         "comprovantes": {
-          "com": 757,
-          "total": 1574
+          "com": 758,
+          "total": 1575
         }
       },
       "proposicoes": {
@@ -5075,7 +5075,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
         "total": 244641.05999999997,
-        "documentos": 2555,
+        "documentos": 2557,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5599,8 +5599,8 @@
           }
         ],
         "comprovantes": {
-          "com": 2273,
-          "total": 2555
+          "com": 2275,
+          "total": 2557
         }
       },
       "proposicoes": {
@@ -6776,7 +6776,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 306616.9300000001,
-        "documentos": 1336,
+        "documentos": 1337,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7222,8 +7222,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1008,
-          "total": 1336
+          "com": 1009,
+          "total": 1337
         }
       },
       "proposicoes": {
@@ -7604,7 +7604,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1144,
+        "documentos": 1147,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -8124,8 +8124,8 @@
           }
         ],
         "comprovantes": {
-          "com": 698,
-          "total": 1144
+          "com": 699,
+          "total": 1147
         }
       },
       "proposicoes": {
