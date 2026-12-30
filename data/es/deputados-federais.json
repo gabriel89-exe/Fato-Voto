@@ -6,12 +6,12 @@
   },
   "uf": "ES",
   "legislatura": 57,
-  "coletadoEm": "2026-12-29T17:17:24.682Z",
+  "coletadoEm": "2026-12-30T18:46:06.772Z",
   "referencia": {
     "bancada": 10,
-    "medianaDespesas": 361648.4850000002,
+    "medianaDespesas": 365175.7000000002,
     "menor": 244641.05999999997,
-    "maior": 586697.8399999997
+    "maior": 591048.0599999997
   },
   "parlamentares": [
     {
@@ -35,19 +35,19 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/204356.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/204356",
       "despesas": {
-        "total": 264235.1799999997,
-        "documentos": 1153,
+        "total": 267135.60999999975,
+        "documentos": 1161,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 253234.45999999973,
-            "notas": 278,
+            "valor": 256134.88999999972,
+            "notas": 279,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
                 "cnpjCpf": "02012862000160",
-                "total": 213188.5099999998,
-                "notas": 241,
+                "total": 216088.93999999983,
+                "notas": 242,
                 "outrosNomes": [
                   "TAM"
                 ]
@@ -348,7 +348,7 @@
           },
           {
             "competencia": "2026-08",
-            "valor": 5454.09
+            "valor": 8354.52
           },
           {
             "competencia": "2026-09",
@@ -367,8 +367,8 @@
           {
             "nome": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
-            "total": 213188.5099999998,
-            "notas": 241,
+            "total": 216088.93999999983,
+            "notas": 242,
             "outrosNomes": [
               "TAM"
             ]
@@ -532,6 +532,15 @@
             "documento": null
           },
           {
+            "id": "2A5A8249-1694-48E2-BF27-EC179F3230EC",
+            "data": "2026-08-07",
+            "tipo": "PASSAGEM AÉREA - SIGEPA",
+            "valor": 2900.43,
+            "fornecedor": "LATAM Airlines Brasil",
+            "cnpjCpf": "02012862000160",
+            "documento": null
+          },
+          {
             "id": "239056",
             "data": "2024-03-31",
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -566,20 +575,11 @@
             "fornecedor": "LATAM Airlines Brasil",
             "cnpjCpf": "02012862000160",
             "documento": null
-          },
-          {
-            "id": "3B48F9BE-C78F-4BCC-ADC9-5316D3EBC70A",
-            "data": "2026-04-28",
-            "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 2566.77,
-            "fornecedor": "LATAM Airlines Brasil",
-            "cnpjCpf": "02012862000160",
-            "documento": null
           }
         ],
         "comprovantes": {
-          "com": 750,
-          "total": 1153
+          "com": 757,
+          "total": 1161
         }
       },
       "proposicoes": {
@@ -870,7 +870,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/204355",
       "despesas": {
         "total": 539531.8399999999,
-        "documentos": 1575,
+        "documentos": 1579,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -1393,7 +1393,7 @@
         ],
         "comprovantes": {
           "com": 758,
-          "total": 1575
+          "total": 1579
         }
       },
       "proposicoes": {
@@ -1645,7 +1645,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220528",
       "despesas": {
         "total": 457346.47000000003,
-        "documentos": 1118,
+        "documentos": 1119,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -2188,7 +2188,7 @@
         ],
         "comprovantes": {
           "com": 451,
-          "total": 1118
+          "total": 1119
         }
       },
       "proposicoes": {
@@ -2449,13 +2449,13 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/178871.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/178871",
       "despesas": {
-        "total": 410274.16,
-        "documentos": 1735,
+        "total": 417328.58999999997,
+        "documentos": 1738,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 395406.16,
-            "notas": 272,
+            "valor": 402460.58999999997,
+            "notas": 275,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
@@ -2478,8 +2478,8 @@
               {
                 "nome": "Gol Linhas Aéreas",
                 "cnpjCpf": "07575651000159",
-                "total": 31000.769999999997,
-                "notas": 23,
+                "total": 38055.19999999999,
+                "notas": 26,
                 "outrosNomes": [
                   "GOL"
                 ]
@@ -2762,7 +2762,7 @@
           },
           {
             "competencia": "2026-08",
-            "valor": 12082.38
+            "valor": 19136.81
           },
           {
             "competencia": "2026-09",
@@ -2799,8 +2799,8 @@
           {
             "nome": "Gol Linhas Aéreas",
             "cnpjCpf": "07575651000159",
-            "total": 31000.769999999997,
-            "notas": 23,
+            "total": 38055.19999999999,
+            "notas": 26,
             "outrosNomes": [
               "GOL"
             ]
@@ -2993,7 +2993,7 @@
         ],
         "comprovantes": {
           "com": 1251,
-          "total": 1735
+          "total": 1738
         }
       },
       "proposicoes": {
@@ -4212,13 +4212,13 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220526.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220526",
       "despesas": {
-        "total": 586697.8399999997,
-        "documentos": 1997,
+        "total": 591048.0599999997,
+        "documentos": 2000,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 470478.27999999985,
-            "notas": 396,
+            "valor": 474828.4999999998,
+            "notas": 398,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
@@ -4232,8 +4232,8 @@
               {
                 "nome": "Gol Linhas Aéreas",
                 "cnpjCpf": "07575651000159",
-                "total": 74981.31999999999,
-                "notas": 53,
+                "total": 79331.54,
+                "notas": 55,
                 "outrosNomes": [
                   "GOL"
                 ]
@@ -4542,7 +4542,7 @@
           },
           {
             "competencia": "2026-08",
-            "valor": 15140.65
+            "valor": 19490.87
           },
           {
             "competencia": "2026-09",
@@ -4578,8 +4578,8 @@
           {
             "nome": "Gol Linhas Aéreas",
             "cnpjCpf": "07575651000159",
-            "total": 74981.31999999999,
-            "notas": 53,
+            "total": 79331.54,
+            "notas": 55,
             "outrosNomes": [
               "GOL"
             ]
@@ -4774,7 +4774,7 @@
         ],
         "comprovantes": {
           "com": 1390,
-          "total": 1997
+          "total": 2000
         }
       },
       "proposicoes": {
@@ -5075,7 +5075,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/178873",
       "despesas": {
         "total": 244641.05999999997,
-        "documentos": 2557,
+        "documentos": 2558,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -5599,8 +5599,8 @@
           }
         ],
         "comprovantes": {
-          "com": 2275,
-          "total": 2557
+          "com": 2276,
+          "total": 2558
         }
       },
       "proposicoes": {
@@ -5925,13 +5925,13 @@
       "urlFotoOficial": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg",
       "paginaOficial": "https://www.camara.leg.br/deputados/220527",
       "despesas": {
-        "total": 513127.6899999999,
-        "documentos": 1732,
+        "total": 515742.8799999999,
+        "documentos": 1737,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 423606.6899999999,
-            "notas": 338,
+            "valor": 426221.8799999999,
+            "notas": 339,
             "fornecedores": [
               {
                 "nome": "LATAM Airlines Brasil",
@@ -5945,8 +5945,8 @@
               {
                 "nome": "Gol Linhas Aéreas",
                 "cnpjCpf": "07575651000159",
-                "total": 76035.98,
-                "notas": 61,
+                "total": 78651.17,
+                "notas": 62,
                 "outrosNomes": [
                   "GOL"
                 ]
@@ -6240,7 +6240,7 @@
           },
           {
             "competencia": "2026-08",
-            "valor": 7676.91
+            "valor": 10292.1
           },
           {
             "competencia": "2026-09",
@@ -6275,8 +6275,8 @@
           {
             "nome": "Gol Linhas Aéreas",
             "cnpjCpf": "07575651000159",
-            "total": 76035.98,
-            "notas": 61,
+            "total": 78651.17,
+            "notas": 62,
             "outrosNomes": [
               "GOL"
             ]
@@ -6468,8 +6468,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1237,
-          "total": 1732
+          "com": 1239,
+          "total": 1737
         }
       },
       "proposicoes": {
@@ -6776,7 +6776,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/220530",
       "despesas": {
         "total": 306616.9300000001,
-        "documentos": 1337,
+        "documentos": 1338,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7222,8 +7222,8 @@
           }
         ],
         "comprovantes": {
-          "com": 1009,
-          "total": 1337
+          "com": 1010,
+          "total": 1338
         }
       },
       "proposicoes": {
@@ -7604,7 +7604,7 @@
       "paginaOficial": "https://www.camara.leg.br/deputados/160517",
       "despesas": {
         "total": 271111.0000000002,
-        "documentos": 1147,
+        "documentos": 1151,
         "porTipo": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
@@ -7872,7 +7872,7 @@
           },
           {
             "competencia": "2025-10",
-            "valor": 15002.650000000003
+            "valor": 15002.650000000001
           },
           {
             "competencia": "2025-11",
@@ -7888,7 +7888,7 @@
           },
           {
             "competencia": "2026-03",
-            "valor": 10565.25
+            "valor": 10565.249999999998
           },
           {
             "competencia": "2026-04",
@@ -8125,7 +8125,7 @@
         ],
         "comprovantes": {
           "com": 699,
-          "total": 1147
+          "total": 1151
         }
       },
       "proposicoes": {
